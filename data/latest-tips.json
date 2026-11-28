@@ -1,21 +1,21 @@
 {
-  "updated": "2026-11-27 17:47 UTC",
+  "updated": "2026-11-28 16:33 UTC",
   "favorites": [
     {
-      "date": "2026-11-28",
-      "match": "West Ham vs Stoke City FC",
-      "selection": "West Ham",
-      "probability": 0.7441,
+      "date": "2026-12-05",
+      "match": "FC Bayern München vs SC Paderborn 07",
+      "selection": "FC Bayern München",
+      "probability": 0.8408,
       "explanation": {
-        "home_expected_goals": 2.54,
-        "away_expected_goals": 0.83,
-        "home_attack_strength": 1.59,
-        "home_defence_strength": 0.91,
-        "away_attack_strength": 0.75,
-        "away_defence_strength": 1.09,
-        "league_home_goals": 1.47,
-        "league_away_goals": 1.22,
-        "summary": "Modellen forventer 2.54 mål til West Ham mod 0.83 til Stoke City FC; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+        "home_expected_goals": 3.4,
+        "away_expected_goals": 0.89,
+        "home_attack_strength": 1.9,
+        "home_defence_strength": 0.84,
+        "away_attack_strength": 0.73,
+        "away_defence_strength": 0.95,
+        "league_home_goals": 1.89,
+        "league_away_goals": 1.45,
+        "summary": "Modellen forventer 3.40 mål til FC Bayern München mod 0.89 til SC Paderborn 07; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       }
     },
     {
@@ -36,24 +36,42 @@
       }
     },
     {
-      "date": "2026-11-28",
-      "match": "PSV vs Go Ahead Eagles",
-      "selection": "PSV",
-      "probability": 0.7381,
+      "date": "2026-12-05",
+      "match": "Bayer 04 Leverkusen vs Borussia Mönchengladbach",
+      "selection": "Bayer 04 Leverkusen",
+      "probability": 0.7389,
       "explanation": {
-        "home_expected_goals": 3.22,
-        "away_expected_goals": 1.35,
-        "home_attack_strength": 1.7,
-        "home_defence_strength": 0.97,
-        "away_attack_strength": 0.91,
-        "away_defence_strength": 1.06,
-        "league_home_goals": 1.78,
-        "league_away_goals": 1.54,
-        "summary": "Modellen forventer 3.22 mål til PSV mod 1.35 til Go Ahead Eagles; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+        "home_expected_goals": 2.46,
+        "away_expected_goals": 0.79,
+        "home_attack_strength": 1.19,
+        "home_defence_strength": 0.77,
+        "away_attack_strength": 0.71,
+        "away_defence_strength": 1.1,
+        "league_home_goals": 1.89,
+        "league_away_goals": 1.45,
+        "summary": "Modellen forventer 2.46 mål til Bayer 04 Leverkusen mod 0.79 til Borussia Mönchengladbach; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       }
     }
   ],
   "upsets": [
+    {
+      "date": "2026-12-05",
+      "match": "SV 07 Elversberg vs VfB Stuttgart",
+      "selection": "SV 07 Elversberg",
+      "probability": 0.3905,
+      "explanation": {
+        "home_expected_goals": 2.17,
+        "away_expected_goals": 2.24,
+        "home_attack_strength": 1.01,
+        "home_defence_strength": 1.1,
+        "away_attack_strength": 1.4,
+        "away_defence_strength": 1.14,
+        "league_home_goals": 1.89,
+        "league_away_goals": 1.45,
+        "summary": "Modellen forventer 2.17 mål til SV 07 Elversberg mod 2.24 til VfB Stuttgart; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+      },
+      "uncertain": false
+    },
     {
       "date": "2026-12-04",
       "match": "Telstar 1963 vs FC Groningen",
@@ -89,27 +107,17 @@
         "summary": "Modellen forventer 1.79 mål til ADO Den Haag mod 1.84 til FC Utrecht; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       },
       "uncertain": false
-    },
-    {
-      "date": "2026-11-29",
-      "match": "Toulouse FC vs Stade Rennais FC 1901",
-      "selection": "Toulouse FC",
-      "probability": 0.378,
-      "explanation": {
-        "home_expected_goals": 1.69,
-        "away_expected_goals": 1.73,
-        "home_attack_strength": 0.88,
-        "home_defence_strength": 1.1,
-        "away_attack_strength": 1.24,
-        "away_defence_strength": 1.23,
-        "league_home_goals": 1.56,
-        "league_away_goals": 1.27,
-        "summary": "Modellen forventer 1.69 mål til Toulouse FC mod 1.73 til Stade Rennais FC 1901; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
-      },
-      "uncertain": false
     }
   ],
   "bold_upsets": [
+    {
+      "date": "2026-12-05",
+      "match": "Chelsea vs Liverpool",
+      "selection": "Chelsea",
+      "probability": 0.3459,
+      "favorite_probability": 0.426,
+      "tier": "bold"
+    },
     {
       "date": "2026-12-04",
       "match": "Sheffield United FC vs West Ham",
@@ -125,14 +133,6 @@
       "probability": 0.3358,
       "favorite_probability": 0.4327,
       "tier": "bold"
-    },
-    {
-      "date": "2026-12-02",
-      "match": "Chelsea vs Crystal Palace",
-      "selection": "Crystal Palace",
-      "probability": 0.3224,
-      "favorite_probability": 0.4359,
-      "tier": "bold"
     }
   ],
   "model_80kr_portfolio": {
@@ -142,68 +142,68 @@
       {
         "type": "single",
         "stake_kr": 40,
-        "combined_probability": 0.7441,
+        "combined_probability": 0.8408,
         "legs": [
           {
-            "date": "2026-11-28",
-            "match": "West Ham vs Stoke City FC",
-            "selection": "West Ham",
-            "probability": 0.7441
+            "date": "2026-12-05",
+            "match": "FC Bayern München vs SC Paderborn 07",
+            "selection": "FC Bayern München",
+            "probability": 0.8408
           }
         ]
       },
       {
         "type": "double",
         "stake_kr": 20,
-        "combined_probability": 0.2866,
+        "combined_probability": 0.3283,
         "legs": [
           {
-            "date": "2026-11-28",
-            "match": "West Ham vs Stoke City FC",
-            "selection": "West Ham",
-            "probability": 0.7441
+            "date": "2026-12-05",
+            "match": "FC Bayern München vs SC Paderborn 07",
+            "selection": "FC Bayern München",
+            "probability": 0.8408
           },
           {
-            "date": "2026-12-04",
-            "match": "Telstar 1963 vs FC Groningen",
-            "selection": "FC Groningen",
-            "probability": 0.3851
+            "date": "2026-12-05",
+            "match": "SV 07 Elversberg vs VfB Stuttgart",
+            "selection": "SV 07 Elversberg",
+            "probability": 0.3905
           }
         ]
       },
       {
         "type": "single",
         "stake_kr": 20,
-        "combined_probability": 0.3851,
+        "combined_probability": 0.3905,
         "legs": [
           {
-            "date": "2026-12-04",
-            "match": "Telstar 1963 vs FC Groningen",
-            "selection": "FC Groningen",
-            "probability": 0.3851
+            "date": "2026-12-05",
+            "match": "SV 07 Elversberg vs VfB Stuttgart",
+            "selection": "SV 07 Elversberg",
+            "probability": 0.3905
           }
         ]
       }
     ]
   },
   "smart_double": {
-    "combined_probability": 0.2866,
-    "expected_odds_90": 3.14,
+    "combined_probability": 0.3283,
+    "expected_odds_90": 2.74,
     "note": null,
     "legs": [
       {
         "role": "solid",
-        "date": "2026-11-28",
-        "match": "West Ham vs Stoke City FC",
-        "selection": "West Ham",
-        "probability": 0.7441
+        "date": "2026-12-05",
+        "match": "FC Bayern München vs SC Paderborn 07",
+        "selection": "FC Bayern München",
+        "probability": 0.8408
       },
       {
         "role": "surprise",
-        "date": "2026-12-04",
-        "match": "Telstar 1963 vs FC Groningen",
-        "selection": "FC Groningen",
-        "probability": 0.3851
+        "date": "2026-12-05",
+        "match": "SV 07 Elversberg vs VfB Stuttgart",
+        "selection": "SV 07 Elversberg",
+        "probability": 0.3905
       }
     ]
   },
