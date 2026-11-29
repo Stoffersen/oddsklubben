@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 16:33 UTC",
+  "updated": "2026-11-29 16:40 UTC",
   "favorites": [
     {
       "date": "2026-12-05",
@@ -19,23 +19,6 @@
       }
     },
     {
-      "date": "2026-11-29",
-      "match": "AS Roma vs AC Monza",
-      "selection": "AS Roma",
-      "probability": 0.743,
-      "explanation": {
-        "home_expected_goals": 2.52,
-        "away_expected_goals": 0.82,
-        "home_attack_strength": 1.41,
-        "home_defence_strength": 0.65,
-        "away_attack_strength": 1.04,
-        "away_defence_strength": 1.36,
-        "league_home_goals": 1.32,
-        "league_away_goals": 1.21,
-        "summary": "Modellen forventer 2.52 mål til AS Roma mod 0.82 til AC Monza; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
-      }
-    },
-    {
       "date": "2026-12-05",
       "match": "Bayer 04 Leverkusen vs Borussia Mönchengladbach",
       "selection": "Bayer 04 Leverkusen",
@@ -50,6 +33,23 @@
         "league_home_goals": 1.89,
         "league_away_goals": 1.45,
         "summary": "Modellen forventer 2.46 mål til Bayer 04 Leverkusen mod 0.79 til Borussia Mönchengladbach; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "match": "Sporting Clube de Portugal vs CS Marítimo",
+      "selection": "Sporting Clube de Portugal",
+      "probability": 0.7343,
+      "explanation": {
+        "home_expected_goals": 2.67,
+        "away_expected_goals": 0.97,
+        "home_attack_strength": 1.68,
+        "home_defence_strength": 0.79,
+        "away_attack_strength": 1.0,
+        "away_defence_strength": 1.09,
+        "league_home_goals": 1.46,
+        "league_away_goals": 1.23,
+        "summary": "Modellen forventer 2.67 mål til Sporting Clube de Portugal mod 0.97 til CS Marítimo; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       }
     }
   ],
@@ -91,20 +91,20 @@
       "uncertain": false
     },
     {
-      "date": "2026-11-29",
-      "match": "ADO Den Haag vs FC Utrecht",
-      "selection": "ADO Den Haag",
-      "probability": 0.3813,
+      "date": "2026-12-02",
+      "match": "Newcastle vs Man United",
+      "selection": "Newcastle",
+      "probability": 0.3718,
       "explanation": {
-        "home_expected_goals": 1.79,
-        "away_expected_goals": 1.84,
-        "home_attack_strength": 0.91,
-        "home_defence_strength": 1.25,
-        "away_attack_strength": 0.96,
-        "away_defence_strength": 1.11,
-        "league_home_goals": 1.78,
-        "league_away_goals": 1.54,
-        "summary": "Modellen forventer 1.79 mål til ADO Den Haag mod 1.84 til FC Utrecht; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+        "home_expected_goals": 1.64,
+        "away_expected_goals": 1.71,
+        "home_attack_strength": 1.21,
+        "home_defence_strength": 1.22,
+        "away_attack_strength": 1.12,
+        "away_defence_strength": 0.89,
+        "league_home_goals": 1.52,
+        "league_away_goals": 1.24,
+        "summary": "Modellen forventer 1.64 mål til Newcastle mod 1.71 til Man United; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       },
       "uncertain": false
     }
@@ -127,11 +127,11 @@
       "tier": "bold"
     },
     {
-      "date": "2026-11-29",
-      "match": "Elche CF vs Club Atlético de Madrid",
-      "selection": "Elche CF",
-      "probability": 0.3358,
-      "favorite_probability": 0.4327,
+      "date": "2026-12-06",
+      "match": "Real Racing Club de Santander vs RC Deportivo La Coruña",
+      "selection": "RC Deportivo La Coruña",
+      "probability": 0.3395,
+      "favorite_probability": 0.431,
       "tier": "bold"
     }
   ],
