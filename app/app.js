@@ -394,6 +394,31 @@ function paintGoldenCage_(rows){
     &&Math.abs(p.winnings-first.winnings)<.005});
   strong.textContent=ties.map(function(p){return players[p.name]}).join(" · ")+" · "+first.against+" imod";
 }
+
+function juleCupStandings_(rows, league, names, parseMoney){
+  var rank=new Map(league.map(function(p,i){return [p.name,i]}));
+  var totals=new Map(names.map(function(name){return [name,0]})), entries=new Map();
+  (rows||[]).forEach(function(e){
+    var w=Number(e.week),name=String(e.player||"").replace(/^[^A-Za-zÆØÅæøå]+/,"").trim();
+    if(![46,47,48,49].includes(w)||!totals.has(name))return;
+    var raw=String(e.money==null?"":e.money).trim(),amount=raw?parseMoney(raw):null;
+    if(amount===null)return;
+    entries.set(JSON.stringify([w,e.round,e.match,name]),{name:name,cents:Math.round(amount*100)});
+  });
+  entries.forEach(function(e){totals.set(e.name,totals.get(e.name)+e.cents)});
+  return {recorded:entries.size>0,ranks:names.map(function(name){return {name:name,cents:totals.get(name)}}).sort(function(a,b){return b.cents-a.cents||rank.get(a.name)-rank.get(b.name)})};
+}
+function paintJuleCup_(rows){
+  var panel=document.getElementById("extras");
+  if(!panel||!Array.isArray(rows))return;
+  var target=Array.from(panel.querySelectorAll(".extra-row")).find(function(el){return /Jule\s*Cup/i.test(el.textContent)});
+  if(!target)return;
+  var strong=target.querySelector("strong");if(!strong)return;
+  var result=juleCupStandings_(rows,leagueStatsFromSaved_(rows).league,Object.keys(players),parseMoney);
+  if(!result.recorded){strong.textContent="– · Ingen registrerede beløb";return}
+  var first=result.ranks[0];
+  strong.textContent=players[first.name]+" · "+new Intl.NumberFormat("da-DK",{minimumFractionDigits:2,maximumFractionDigits:2}).format(first.cents/100)+" kr";
+}
 function paintLeagueAndGoals_(rows){
   if(!Array.isArray(rows))return;
   var data=leagueStatsFromSaved_(rows),played=data.league.some(function(x){return x.played>0});
@@ -458,7 +483,7 @@ window.refreshManagerStandings=function(){
     return res.json();
   }).then(function(out){
     if(!out||!out.ok||!Array.isArray(out.saved))throw new Error("mangler data");
-    savedEntries=out.saved;paintLeagueAndGoals_(out.saved);paintManagerFromSaved_(out.saved);paintSeasonBalance_(out.saved);paintWeeklyFinance_(out.saved);paintHattricks_(out.saved);paintSaksespark_(out.saved);paintGoldenCage_(out.saved);paintGoalOfYear_(out.saved);
+    savedEntries=out.saved;paintLeagueAndGoals_(out.saved);paintManagerFromSaved_(out.saved);paintSeasonBalance_(out.saved);paintWeeklyFinance_(out.saved);paintHattricks_(out.saved);paintSaksespark_(out.saved);paintGoldenCage_(out.saved);paintGoalOfYear_(out.saved);paintJuleCup_(out.saved);
   }).catch(function(){
     var mood=document.querySelector("#money .mood");
     if(mood)mood.textContent="Kunne ikke hente aktuel stilling · prøv igen senere";
