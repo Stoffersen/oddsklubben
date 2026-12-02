@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 20:39 UTC",
+  "updated": "2026-12-02 05:10 UTC",
   "favorites": [
     {
       "date": "2026-12-05",
@@ -19,6 +19,23 @@
       }
     },
     {
+      "date": "2026-12-09",
+      "match": "Southampton FC vs Burnley",
+      "selection": "Southampton FC",
+      "probability": 0.7644,
+      "explanation": {
+        "home_expected_goals": 2.72,
+        "away_expected_goals": 0.86,
+        "home_attack_strength": 1.38,
+        "home_defence_strength": 0.76,
+        "away_attack_strength": 0.93,
+        "away_defence_strength": 1.35,
+        "league_home_goals": 1.47,
+        "league_away_goals": 1.22,
+        "summary": "Modellen forventer 2.72 mål til Southampton FC mod 0.86 til Burnley; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+      }
+    },
+    {
       "date": "2026-12-05",
       "match": "Bayer 04 Leverkusen vs Borussia Mönchengladbach",
       "selection": "Bayer 04 Leverkusen",
@@ -33,23 +50,6 @@
         "league_home_goals": 1.89,
         "league_away_goals": 1.45,
         "summary": "Modellen forventer 2.46 mål til Bayer 04 Leverkusen mod 0.79 til Borussia Mönchengladbach; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "match": "Sporting Clube de Portugal vs CS Marítimo",
-      "selection": "Sporting Clube de Portugal",
-      "probability": 0.7343,
-      "explanation": {
-        "home_expected_goals": 2.67,
-        "away_expected_goals": 0.97,
-        "home_attack_strength": 1.68,
-        "home_defence_strength": 0.79,
-        "away_attack_strength": 1.0,
-        "away_defence_strength": 1.09,
-        "league_home_goals": 1.46,
-        "league_away_goals": 1.23,
-        "summary": "Modellen forventer 2.67 mål til Sporting Clube de Portugal mod 0.97 til CS Marítimo; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       }
     }
   ],
@@ -87,24 +87,6 @@
         "league_home_goals": 1.78,
         "league_away_goals": 1.54,
         "summary": "Modellen forventer 1.68 mål til FC Groningen mod 1.68 til Telstar 1963; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
-      },
-      "uncertain": false
-    },
-    {
-      "date": "2026-12-02",
-      "match": "Newcastle vs Man United",
-      "selection": "Newcastle",
-      "probability": 0.3718,
-      "explanation": {
-        "home_expected_goals": 1.64,
-        "away_expected_goals": 1.71,
-        "home_attack_strength": 1.21,
-        "home_defence_strength": 1.22,
-        "away_attack_strength": 1.12,
-        "away_defence_strength": 0.89,
-        "league_home_goals": 1.52,
-        "league_away_goals": 1.24,
-        "summary": "Modellen forventer 1.64 mål til Newcastle mod 1.71 til Man United; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       },
       "uncertain": false
     }
