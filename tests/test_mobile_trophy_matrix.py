@@ -58,11 +58,14 @@ class TrophyMatrixTests(unittest.TestCase):
         self.assertEqual(len(mobile), len(website))
         for original, app in zip(website[1:], mobile[1:]):
             self.assertEqual(app, original)
+        jule = next(row for row in mobile if row[0][0] == "Jule Cup")
+        self.assertEqual(jule[2], ("2", False))
+        self.assertEqual(jule[4], ("2", True))
         champions = [champ for row in mobile[1:-1] for _, champ in row]
         self.assertEqual(sum(champions), 15)
         self.assertTrue(all(sum(champ for _, champ in row) == 1 for row in mobile[1:-1]))
         self.assertEqual([value for value, _ in mobile[-1]], [
-            "Pokaler Total", "72", "31", "44", "14", "41", "9", "4", "5"
+            "Pokaler Total", "72", "31", "44", "15", "41", "9", "4", "5"
         ])
 
     def test_mobile_trophy_table_is_inside_trophy_view_not_a_website_link(self):
@@ -87,7 +90,7 @@ class TrophyMatrixTests(unittest.TestCase):
         self.assertRegex(css, r"\.mobile-trophy-matrix th:first-child\{[^}]*position:sticky")
         self.assertIn("app/styles.css?v=20261122-bot-retired", page)
         self.assertIn("app/styles.css?v=20261122-bot-retired", sw)
-        self.assertIn("oddsklubben-shell-v117", sw)
+        self.assertIn("oddsklubben-shell-v118", sw)
 
 
 if __name__ == "__main__":
