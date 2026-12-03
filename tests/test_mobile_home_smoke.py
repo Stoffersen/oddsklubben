@@ -79,11 +79,13 @@ class MobileHomeSmoke(unittest.TestCase):
         page=(ROOT/"index.html").read_text()
         self.assertIn('id="money"',page)
 
-    def test_supercup_trophy_total_matches_recorded_sheet(self):
+    def test_trophy_totals_include_confirmed_2026_27_cups(self):
         page=(ROOT/"index.html").read_text()
         self.assertIn('<strong>🙏 Kardinalus</strong><span><b>72</b> pokaler i alt',page)
         self.assertIn('<b>72</b> pokaler i alt',page)
-        self.assertIn('inkl. Supercup 2026/27',page)
+        self.assertIn('inkl. Jule Cup 2026/27',page)
+        self.assertIn('trophies:15,league:0',page)
+        self.assertIn('<td>44</td><td>15</td><td>41</td>',page)
 
     def test_season_chart_uses_saved_entries(self):
         script=(ROOT/"app/app.js").read_text()
