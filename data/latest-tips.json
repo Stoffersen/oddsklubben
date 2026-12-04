@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 09:35 UTC",
+  "updated": "2026-12-04 16:34 UTC",
   "favorites": [
     {
       "date": "2026-12-05",
@@ -71,24 +71,6 @@
         "summary": "Modellen forventer 2.17 mål til SV 07 Elversberg mod 2.24 til VfB Stuttgart; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       },
       "uncertain": false
-    },
-    {
-      "date": "2026-12-04",
-      "match": "Telstar 1963 vs FC Groningen",
-      "selection": "FC Groningen",
-      "probability": 0.3851,
-      "explanation": {
-        "home_expected_goals": 1.68,
-        "away_expected_goals": 1.68,
-        "home_attack_strength": 0.97,
-        "home_defence_strength": 1.13,
-        "away_attack_strength": 0.96,
-        "away_defence_strength": 0.97,
-        "league_home_goals": 1.78,
-        "league_away_goals": 1.54,
-        "summary": "Modellen forventer 1.68 mål til FC Groningen mod 1.68 til Telstar 1963; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
-      },
-      "uncertain": false
     }
   ],
   "bold_upsets": [
@@ -101,19 +83,19 @@
       "tier": "bold"
     },
     {
-      "date": "2026-12-04",
-      "match": "Sheffield United FC vs West Ham",
-      "selection": "Sheffield United FC",
-      "probability": 0.343,
-      "favorite_probability": 0.4365,
-      "tier": "bold"
-    },
-    {
       "date": "2026-12-06",
       "match": "Real Racing Club de Santander vs RC Deportivo La Coruña",
       "selection": "RC Deportivo La Coruña",
       "probability": 0.3395,
       "favorite_probability": 0.431,
+      "tier": "bold"
+    },
+    {
+      "date": "2026-12-06",
+      "match": "Go Ahead Eagles vs FC Twente '65",
+      "selection": "FC Twente '65",
+      "probability": 0.338,
+      "favorite_probability": 0.4384,
       "tier": "bold"
     }
   ],
