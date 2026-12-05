@@ -1,23 +1,6 @@
 {
-  "updated": "2026-12-04 16:34 UTC",
+  "updated": "2026-12-05 16:45 UTC",
   "favorites": [
-    {
-      "date": "2026-12-05",
-      "match": "FC Bayern München vs SC Paderborn 07",
-      "selection": "FC Bayern München",
-      "probability": 0.8408,
-      "explanation": {
-        "home_expected_goals": 3.4,
-        "away_expected_goals": 0.89,
-        "home_attack_strength": 1.9,
-        "home_defence_strength": 0.84,
-        "away_attack_strength": 0.73,
-        "away_defence_strength": 0.95,
-        "league_home_goals": 1.89,
-        "league_away_goals": 1.45,
-        "summary": "Modellen forventer 3.40 mål til FC Bayern München mod 0.89 til SC Paderborn 07; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
-      }
-    },
     {
       "date": "2026-12-09",
       "match": "Southampton FC vs Burnley",
@@ -36,52 +19,97 @@
       }
     },
     {
-      "date": "2026-12-05",
-      "match": "Bayer 04 Leverkusen vs Borussia Mönchengladbach",
-      "selection": "Bayer 04 Leverkusen",
-      "probability": 0.7389,
+      "date": "2026-12-06",
+      "match": "Sporting Clube de Portugal vs CS Marítimo",
+      "selection": "Sporting Clube de Portugal",
+      "probability": 0.7343,
       "explanation": {
-        "home_expected_goals": 2.46,
-        "away_expected_goals": 0.79,
-        "home_attack_strength": 1.19,
-        "home_defence_strength": 0.77,
-        "away_attack_strength": 0.71,
-        "away_defence_strength": 1.1,
-        "league_home_goals": 1.89,
-        "league_away_goals": 1.45,
-        "summary": "Modellen forventer 2.46 mål til Bayer 04 Leverkusen mod 0.79 til Borussia Mönchengladbach; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+        "home_expected_goals": 2.67,
+        "away_expected_goals": 0.97,
+        "home_attack_strength": 1.68,
+        "home_defence_strength": 0.79,
+        "away_attack_strength": 1.0,
+        "away_defence_strength": 1.09,
+        "league_home_goals": 1.46,
+        "league_away_goals": 1.23,
+        "summary": "Modellen forventer 2.67 mål til Sporting Clube de Portugal mod 0.97 til CS Marítimo; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "match": "CD Nacional vs Sport Lisboa e Benfica",
+      "selection": "Sport Lisboa e Benfica",
+      "probability": 0.7236,
+      "explanation": {
+        "home_expected_goals": 0.91,
+        "away_expected_goals": 2.53,
+        "home_attack_strength": 0.93,
+        "home_defence_strength": 1.2,
+        "away_attack_strength": 1.71,
+        "away_defence_strength": 0.67,
+        "league_home_goals": 1.46,
+        "league_away_goals": 1.23,
+        "summary": "Modellen forventer 2.53 mål til Sport Lisboa e Benfica mod 0.91 til CD Nacional; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
       }
     }
   ],
   "upsets": [
     {
-      "date": "2026-12-05",
-      "match": "SV 07 Elversberg vs VfB Stuttgart",
-      "selection": "SV 07 Elversberg",
-      "probability": 0.3905,
+      "date": "2026-12-12",
+      "match": "Borussia Mönchengladbach vs Eintracht Frankfurt",
+      "selection": "Borussia Mönchengladbach",
+      "probability": 0.3888,
       "explanation": {
-        "home_expected_goals": 2.17,
-        "away_expected_goals": 2.24,
-        "home_attack_strength": 1.01,
+        "home_expected_goals": 1.95,
+        "away_expected_goals": 1.99,
+        "home_attack_strength": 0.96,
         "home_defence_strength": 1.1,
-        "away_attack_strength": 1.4,
-        "away_defence_strength": 1.14,
+        "away_attack_strength": 1.24,
+        "away_defence_strength": 1.08,
         "league_home_goals": 1.89,
         "league_away_goals": 1.45,
-        "summary": "Modellen forventer 2.17 mål til SV 07 Elversberg mod 2.24 til VfB Stuttgart; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+        "summary": "Modellen forventer 1.95 mål til Borussia Mönchengladbach mod 1.99 til Eintracht Frankfurt; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+      },
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-12",
+      "match": "Hamburger SV vs FC Schalke 04",
+      "selection": "Hamburger SV",
+      "probability": 0.3776,
+      "explanation": {
+        "home_expected_goals": 1.57,
+        "away_expected_goals": 1.59,
+        "home_attack_strength": 0.82,
+        "home_defence_strength": 1.08,
+        "away_attack_strength": 1.01,
+        "away_defence_strength": 1.01,
+        "league_home_goals": 1.89,
+        "league_away_goals": 1.45,
+        "summary": "Modellen forventer 1.57 mål til Hamburger SV mod 1.59 til FC Schalke 04; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+      },
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-12",
+      "match": "Cardiff City FC vs Southampton FC",
+      "selection": "Cardiff City FC",
+      "probability": 0.3757,
+      "explanation": {
+        "home_expected_goals": 1.54,
+        "away_expected_goals": 1.57,
+        "home_attack_strength": 1.09,
+        "home_defence_strength": 1.01,
+        "away_attack_strength": 1.28,
+        "away_defence_strength": 0.96,
+        "league_home_goals": 1.47,
+        "league_away_goals": 1.22,
+        "summary": "Modellen forventer 1.54 mål til Cardiff City FC mod 1.57 til Southampton FC; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       },
       "uncertain": false
     }
   ],
   "bold_upsets": [
-    {
-      "date": "2026-12-05",
-      "match": "Chelsea vs Liverpool",
-      "selection": "Chelsea",
-      "probability": 0.3459,
-      "favorite_probability": 0.426,
-      "tier": "bold"
-    },
     {
       "date": "2026-12-06",
       "match": "Real Racing Club de Santander vs RC Deportivo La Coruña",
@@ -97,6 +125,14 @@
       "probability": 0.338,
       "favorite_probability": 0.4384,
       "tier": "bold"
+    },
+    {
+      "date": "2026-12-12",
+      "match": "SC Paderborn 07 vs SV 07 Elversberg",
+      "selection": "SV 07 Elversberg",
+      "probability": 0.3331,
+      "favorite_probability": 0.4311,
+      "tier": "bold"
     }
   ],
   "model_80kr_portfolio": {
@@ -106,68 +142,68 @@
       {
         "type": "single",
         "stake_kr": 40,
-        "combined_probability": 0.8408,
+        "combined_probability": 0.7644,
         "legs": [
           {
-            "date": "2026-12-05",
-            "match": "FC Bayern München vs SC Paderborn 07",
-            "selection": "FC Bayern München",
-            "probability": 0.8408
+            "date": "2026-12-09",
+            "match": "Southampton FC vs Burnley",
+            "selection": "Southampton FC",
+            "probability": 0.7644
           }
         ]
       },
       {
         "type": "double",
         "stake_kr": 20,
-        "combined_probability": 0.3283,
+        "combined_probability": 0.2972,
         "legs": [
           {
-            "date": "2026-12-05",
-            "match": "FC Bayern München vs SC Paderborn 07",
-            "selection": "FC Bayern München",
-            "probability": 0.8408
+            "date": "2026-12-09",
+            "match": "Southampton FC vs Burnley",
+            "selection": "Southampton FC",
+            "probability": 0.7644
           },
           {
-            "date": "2026-12-05",
-            "match": "SV 07 Elversberg vs VfB Stuttgart",
-            "selection": "SV 07 Elversberg",
-            "probability": 0.3905
+            "date": "2026-12-12",
+            "match": "Borussia Mönchengladbach vs Eintracht Frankfurt",
+            "selection": "Borussia Mönchengladbach",
+            "probability": 0.3888
           }
         ]
       },
       {
         "type": "single",
         "stake_kr": 20,
-        "combined_probability": 0.3905,
+        "combined_probability": 0.3888,
         "legs": [
           {
-            "date": "2026-12-05",
-            "match": "SV 07 Elversberg vs VfB Stuttgart",
-            "selection": "SV 07 Elversberg",
-            "probability": 0.3905
+            "date": "2026-12-12",
+            "match": "Borussia Mönchengladbach vs Eintracht Frankfurt",
+            "selection": "Borussia Mönchengladbach",
+            "probability": 0.3888
           }
         ]
       }
     ]
   },
   "smart_double": {
-    "combined_probability": 0.3283,
-    "expected_odds_90": 2.74,
+    "combined_probability": 0.2972,
+    "expected_odds_90": 3.03,
     "note": null,
     "legs": [
       {
         "role": "solid",
-        "date": "2026-12-05",
-        "match": "FC Bayern München vs SC Paderborn 07",
-        "selection": "FC Bayern München",
-        "probability": 0.8408
+        "date": "2026-12-09",
+        "match": "Southampton FC vs Burnley",
+        "selection": "Southampton FC",
+        "probability": 0.7644
       },
       {
         "role": "surprise",
-        "date": "2026-12-05",
-        "match": "SV 07 Elversberg vs VfB Stuttgart",
-        "selection": "SV 07 Elversberg",
-        "probability": 0.3905
+        "date": "2026-12-12",
+        "match": "Borussia Mönchengladbach vs Eintracht Frankfurt",
+        "selection": "Borussia Mönchengladbach",
+        "probability": 0.3888
       }
     ]
   },
