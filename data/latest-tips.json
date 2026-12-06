@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-05 16:45 UTC",
+  "updated": "2026-12-06 16:45 UTC",
   "favorites": [
+    {
+      "date": "2026-12-13",
+      "match": "Real Madrid CF vs CA Osasuna",
+      "selection": "Real Madrid CF",
+      "probability": 0.7773,
+      "explanation": {
+        "home_expected_goals": 2.71,
+        "away_expected_goals": 0.79,
+        "home_attack_strength": 1.5,
+        "home_defence_strength": 0.81,
+        "away_attack_strength": 0.83,
+        "away_defence_strength": 1.11,
+        "league_home_goals": 1.63,
+        "league_away_goals": 1.18,
+        "summary": "Modellen forventer 2.71 mål til Real Madrid CF mod 0.79 til CA Osasuna; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "match": "FC Internazionale Milano vs Torino FC",
+      "selection": "FC Internazionale Milano",
+      "probability": 0.768,
+      "explanation": {
+        "home_expected_goals": 2.91,
+        "away_expected_goals": 0.98,
+        "home_attack_strength": 1.85,
+        "home_defence_strength": 0.94,
+        "away_attack_strength": 0.85,
+        "away_defence_strength": 1.19,
+        "league_home_goals": 1.32,
+        "league_away_goals": 1.21,
+        "summary": "Modellen forventer 2.91 mål til FC Internazionale Milano mod 0.98 til Torino FC; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+      }
+    },
     {
       "date": "2026-12-09",
       "match": "Southampton FC vs Burnley",
@@ -16,40 +50,6 @@
         "league_home_goals": 1.47,
         "league_away_goals": 1.22,
         "summary": "Modellen forventer 2.72 mål til Southampton FC mod 0.86 til Burnley; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "match": "Sporting Clube de Portugal vs CS Marítimo",
-      "selection": "Sporting Clube de Portugal",
-      "probability": 0.7343,
-      "explanation": {
-        "home_expected_goals": 2.67,
-        "away_expected_goals": 0.97,
-        "home_attack_strength": 1.68,
-        "home_defence_strength": 0.79,
-        "away_attack_strength": 1.0,
-        "away_defence_strength": 1.09,
-        "league_home_goals": 1.46,
-        "league_away_goals": 1.23,
-        "summary": "Modellen forventer 2.67 mål til Sporting Clube de Portugal mod 0.97 til CS Marítimo; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "match": "CD Nacional vs Sport Lisboa e Benfica",
-      "selection": "Sport Lisboa e Benfica",
-      "probability": 0.7236,
-      "explanation": {
-        "home_expected_goals": 0.91,
-        "away_expected_goals": 2.53,
-        "home_attack_strength": 0.93,
-        "home_defence_strength": 1.2,
-        "away_attack_strength": 1.71,
-        "away_defence_strength": 0.67,
-        "league_home_goals": 1.46,
-        "league_away_goals": 1.23,
-        "summary": "Modellen forventer 2.53 mål til Sport Lisboa e Benfica mod 0.91 til CD Nacional; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
       }
     }
   ],
@@ -73,6 +73,24 @@
       "uncertain": false
     },
     {
+      "date": "2026-12-13",
+      "match": "Elche CF vs Sevilla FC",
+      "selection": "Sevilla FC",
+      "probability": 0.3794,
+      "explanation": {
+        "home_expected_goals": 1.55,
+        "away_expected_goals": 1.54,
+        "home_attack_strength": 0.96,
+        "home_defence_strength": 1.27,
+        "away_attack_strength": 1.03,
+        "away_defence_strength": 0.99,
+        "league_home_goals": 1.63,
+        "league_away_goals": 1.18,
+        "summary": "Modellen forventer 1.54 mål til Sevilla FC mod 1.55 til Elche CF; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
+      },
+      "uncertain": false
+    },
+    {
       "date": "2026-12-12",
       "match": "Hamburger SV vs FC Schalke 04",
       "selection": "Hamburger SV",
@@ -89,41 +107,15 @@
         "summary": "Modellen forventer 1.57 mål til Hamburger SV mod 1.59 til FC Schalke 04; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       },
       "uncertain": false
-    },
-    {
-      "date": "2026-12-12",
-      "match": "Cardiff City FC vs Southampton FC",
-      "selection": "Cardiff City FC",
-      "probability": 0.3757,
-      "explanation": {
-        "home_expected_goals": 1.54,
-        "away_expected_goals": 1.57,
-        "home_attack_strength": 1.09,
-        "home_defence_strength": 1.01,
-        "away_attack_strength": 1.28,
-        "away_defence_strength": 0.96,
-        "league_home_goals": 1.47,
-        "league_away_goals": 1.22,
-        "summary": "Modellen forventer 1.54 mål til Cardiff City FC mod 1.57 til Southampton FC; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
-      },
-      "uncertain": false
     }
   ],
   "bold_upsets": [
     {
-      "date": "2026-12-06",
-      "match": "Real Racing Club de Santander vs RC Deportivo La Coruña",
-      "selection": "RC Deportivo La Coruña",
-      "probability": 0.3395,
-      "favorite_probability": 0.431,
-      "tier": "bold"
-    },
-    {
-      "date": "2026-12-06",
-      "match": "Go Ahead Eagles vs FC Twente '65",
-      "selection": "FC Twente '65",
-      "probability": 0.338,
-      "favorite_probability": 0.4384,
+      "date": "2026-12-13",
+      "match": "AZ vs NEC",
+      "selection": "NEC",
+      "probability": 0.3291,
+      "favorite_probability": 0.4559,
       "tier": "bold"
     },
     {
@@ -132,6 +124,14 @@
       "selection": "SV 07 Elversberg",
       "probability": 0.3331,
       "favorite_probability": 0.4311,
+      "tier": "bold"
+    },
+    {
+      "date": "2026-12-09",
+      "match": "Preston North End FC vs Portsmouth FC",
+      "selection": "Preston North End FC",
+      "probability": 0.3347,
+      "favorite_probability": 0.4156,
       "tier": "bold"
     }
   ],
@@ -142,26 +142,26 @@
       {
         "type": "single",
         "stake_kr": 40,
-        "combined_probability": 0.7644,
+        "combined_probability": 0.7773,
         "legs": [
           {
-            "date": "2026-12-09",
-            "match": "Southampton FC vs Burnley",
-            "selection": "Southampton FC",
-            "probability": 0.7644
+            "date": "2026-12-13",
+            "match": "Real Madrid CF vs CA Osasuna",
+            "selection": "Real Madrid CF",
+            "probability": 0.7773
           }
         ]
       },
       {
         "type": "double",
         "stake_kr": 20,
-        "combined_probability": 0.2972,
+        "combined_probability": 0.3022,
         "legs": [
           {
-            "date": "2026-12-09",
-            "match": "Southampton FC vs Burnley",
-            "selection": "Southampton FC",
-            "probability": 0.7644
+            "date": "2026-12-13",
+            "match": "Real Madrid CF vs CA Osasuna",
+            "selection": "Real Madrid CF",
+            "probability": 0.7773
           },
           {
             "date": "2026-12-12",
@@ -187,16 +187,16 @@
     ]
   },
   "smart_double": {
-    "combined_probability": 0.2972,
-    "expected_odds_90": 3.03,
+    "combined_probability": 0.3022,
+    "expected_odds_90": 2.98,
     "note": null,
     "legs": [
       {
         "role": "solid",
-        "date": "2026-12-09",
-        "match": "Southampton FC vs Burnley",
-        "selection": "Southampton FC",
-        "probability": 0.7644
+        "date": "2026-12-13",
+        "match": "Real Madrid CF vs CA Osasuna",
+        "selection": "Real Madrid CF",
+        "probability": 0.7773
       },
       {
         "role": "surprise",
