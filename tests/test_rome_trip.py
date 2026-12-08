@@ -14,12 +14,18 @@ class RomeTripTests(unittest.TestCase):
         self.assertIn('button.hidden=!active', page)
     def test_trip_information(self):
         page = (ROOT / "index.html").read_text().split('id="romeTripPage"',1)[1].split('<main id="trophies"',1)[0]
-        for value in ('EJU2996','EJU2995','15:00','17:20','12:00','14:30','Hotel Tirreno','Lazio','Juventus','blok 22B','590 €','45 × 36 × 20 cm'):
+        for value in ('EJU2996','EJU2995','15:00','17:20','12:00','14:30','Hotel Tirreno','Lazio','Juventus','blok 22B','45 × 36 × 20 cm'):
             self.assertIn(value,page)
         self.assertIn('Endeligt kamptidspunkt afventes',page)
 
     def test_booked_rome_airport_transfer(self):
         page = (ROOT / "index.html").read_text().split('id="romeTripPage"',1)[1].split('<main id="trophies"',1)[0]
-        for value in ('Leonardo Express','Fiumicino Lufthavn → Roma Termini','Roma Termini → Fiumicino Lufthavn','1.205 kr.','241 kr.','✓ Booket'):
+        for value in ('Leonardo Express','Fiumicino Lufthavn → Roma Termini','Roma Termini → Fiumicino Lufthavn','✓ Booket'):
             self.assertIn(value,page)
         self.assertIn('Transport til og fra Hamborg Lufthavn',page)
+
+    def test_trip_has_no_prices(self):
+        page = (ROOT / "index.html").read_text().split('id="romeTripPage"',1)[1].split('<main id="trophies"',1)[0]
+        self.assertIn('Oddsklubben betaler alle udgifter til turen.',page)
+        self.assertNotRegex(page, r'\d\s*(?:€|kr\.)')
+        self.assertNotIn('Samlet pris',page)
