@@ -26,6 +26,12 @@ class RomeTripTests(unittest.TestCase):
 
     def test_trip_has_no_prices(self):
         page = (ROOT / "index.html").read_text().split('id="romeTripPage"',1)[1].split('<main id="trophies"',1)[0]
-        self.assertIn('Oddsklubben betaler alle udgifter til turen.',page)
+        self.assertIn('<h1>Fodboldtur til Rom</h1>',page)
         self.assertNotRegex(page, r'\d\s*(?:€|kr\.)')
         self.assertNotIn('Samlet pris',page)
+
+    def test_compact_trip_intro(self):
+        page = (ROOT / "index.html").read_text()
+        intro = page.split('<header class="rome-trip-hero">',1)[1].split('</header>',1)[0]
+        self.assertEqual(intro, '<h1>Fodboldtur til Rom</h1><p>Her finder du praktiske oplysninger om turen, efterhånden som de er klar.</p>')
+        self.assertIn('.rome-trip-hero{color:#163d27;margin:8px 0 14px;padding:0}',page)
