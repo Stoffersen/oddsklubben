@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 19:56 UTC",
+  "updated": "2026-12-09 22:56 UTC",
   "favorites": [
     {
       "date": "2026-12-13",
@@ -36,20 +36,20 @@
       }
     },
     {
-      "date": "2026-12-09",
-      "match": "Southampton FC vs Burnley",
-      "selection": "Southampton FC",
-      "probability": 0.7644,
+      "date": "2026-12-13",
+      "match": "Real Betis Balompié vs Real Racing Club de Santander",
+      "selection": "Real Betis Balompié",
+      "probability": 0.7643,
       "explanation": {
-        "home_expected_goals": 2.72,
-        "away_expected_goals": 0.86,
-        "home_attack_strength": 1.38,
-        "home_defence_strength": 0.76,
-        "away_attack_strength": 0.93,
-        "away_defence_strength": 1.35,
-        "league_home_goals": 1.47,
-        "league_away_goals": 1.22,
-        "summary": "Modellen forventer 2.72 mål til Southampton FC mod 0.86 til Burnley; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+        "home_expected_goals": 2.66,
+        "away_expected_goals": 0.82,
+        "home_attack_strength": 0.99,
+        "home_defence_strength": 0.74,
+        "away_attack_strength": 0.94,
+        "away_defence_strength": 1.65,
+        "league_home_goals": 1.63,
+        "league_away_goals": 1.18,
+        "summary": "Modellen forventer 2.66 mål til Real Betis Balompié mod 0.82 til Real Racing Club de Santander; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       }
     }
   ],
@@ -127,11 +127,11 @@
       "tier": "bold"
     },
     {
-      "date": "2026-12-09",
-      "match": "Preston North End FC vs Portsmouth FC",
-      "selection": "Preston North End FC",
-      "probability": 0.3347,
-      "favorite_probability": 0.4156,
+      "date": "2026-12-12",
+      "match": "FC Utrecht vs Fortuna Sittard",
+      "selection": "Fortuna Sittard",
+      "probability": 0.3171,
+      "favorite_probability": 0.456,
       "tier": "bold"
     }
   ],
