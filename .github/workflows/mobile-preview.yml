@@ -25,7 +25,7 @@ jobs:
           test -f index.html
           test -f ture.html
           test -f sw.js
-          grep -Fq 'href="ture.html">🏟️ Kampe vi har set' index.html
+          grep -Fq 'href="ture.html" class="home-menu-row"' index.html
           grep -Fq 'class="archive-app-back" href="index.html"' ture.html
       - uses: actions/upload-pages-artifact@v5
         with:

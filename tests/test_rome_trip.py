@@ -5,7 +5,8 @@ class RomeTripTests(unittest.TestCase):
     def test_button_order_and_return_navigation(self):
         page = (ROOT / "index.html").read_text()
         self.assertLess(page.index('id="openEntry"'), page.index('id="openRomeTrip"'))
-        self.assertLess(page.index('id="openRomeTrip"'), page.index('id="openStandings"'))
+        self.assertLess(page.index('id="openStandings"'), page.index('id="openRomeTrip"'))
+        self.assertLess(page.index('id="homeClubTitle"'), page.index('id="openRomeTrip"'))
         self.assertIn('id="romeTripPage" class="rome-trip-page" hidden', page)
         self.assertIn('document.getElementById("romeTripPage").hidden=true', page)
         self.assertIn('document.getElementById("backRomeTrip").onclick=close', page)
