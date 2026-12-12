@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-11 00:53 UTC",
+  "updated": "2026-12-12 00:58 UTC",
   "favorites": [
+    {
+      "date": "2026-12-19",
+      "match": "FC Bayern München vs SV Werder Bremen",
+      "selection": "FC Bayern München",
+      "probability": 0.8264,
+      "explanation": {
+        "home_expected_goals": 3.38,
+        "away_expected_goals": 0.96,
+        "home_attack_strength": 1.9,
+        "home_defence_strength": 0.84,
+        "away_attack_strength": 0.79,
+        "away_defence_strength": 0.94,
+        "league_home_goals": 1.89,
+        "league_away_goals": 1.45,
+        "summary": "Modellen forventer 3.38 mål til FC Bayern München mod 0.96 til SV Werder Bremen; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+      }
+    },
     {
       "date": "2026-12-13",
       "match": "Real Madrid CF vs CA Osasuna",
@@ -34,41 +51,24 @@
         "league_away_goals": 1.21,
         "summary": "Modellen forventer 2.91 mål til FC Internazionale Milano mod 0.98 til Torino FC; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       }
-    },
-    {
-      "date": "2026-12-13",
-      "match": "Real Betis Balompié vs Real Racing Club de Santander",
-      "selection": "Real Betis Balompié",
-      "probability": 0.7643,
-      "explanation": {
-        "home_expected_goals": 2.66,
-        "away_expected_goals": 0.82,
-        "home_attack_strength": 0.99,
-        "home_defence_strength": 0.74,
-        "away_attack_strength": 0.94,
-        "away_defence_strength": 1.65,
-        "league_home_goals": 1.63,
-        "league_away_goals": 1.18,
-        "summary": "Modellen forventer 2.66 mål til Real Betis Balompié mod 0.82 til Real Racing Club de Santander; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
-      }
     }
   ],
   "upsets": [
     {
-      "date": "2026-12-12",
-      "match": "Borussia Mönchengladbach vs Eintracht Frankfurt",
-      "selection": "Borussia Mönchengladbach",
-      "probability": 0.3888,
+      "date": "2026-12-19",
+      "match": "Norwich City FC vs Wolves",
+      "selection": "Wolves",
+      "probability": 0.3812,
       "explanation": {
-        "home_expected_goals": 1.95,
-        "away_expected_goals": 1.99,
-        "home_attack_strength": 0.96,
-        "home_defence_strength": 1.1,
-        "away_attack_strength": 1.24,
-        "away_defence_strength": 1.08,
-        "league_home_goals": 1.89,
-        "league_away_goals": 1.45,
-        "summary": "Modellen forventer 1.95 mål til Borussia Mönchengladbach mod 1.99 til Eintracht Frankfurt; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+        "home_expected_goals": 1.68,
+        "away_expected_goals": 1.66,
+        "home_attack_strength": 1.07,
+        "home_defence_strength": 1.09,
+        "away_attack_strength": 1.25,
+        "away_defence_strength": 1.07,
+        "league_home_goals": 1.47,
+        "league_away_goals": 1.22,
+        "summary": "Modellen forventer 1.66 mål til Wolves mod 1.68 til Norwich City FC; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
       },
       "uncertain": false
     },
@@ -91,20 +91,20 @@
       "uncertain": false
     },
     {
-      "date": "2026-12-12",
-      "match": "Hamburger SV vs FC Schalke 04",
-      "selection": "Hamburger SV",
-      "probability": 0.3776,
+      "date": "2026-12-19",
+      "match": "1. FC Union Berlin vs TSG 1899 Hoffenheim",
+      "selection": "TSG 1899 Hoffenheim",
+      "probability": 0.3783,
       "explanation": {
-        "home_expected_goals": 1.57,
-        "away_expected_goals": 1.59,
-        "home_attack_strength": 0.82,
-        "home_defence_strength": 1.08,
-        "away_attack_strength": 1.01,
-        "away_defence_strength": 1.01,
+        "home_expected_goals": 1.89,
+        "away_expected_goals": 1.82,
+        "home_attack_strength": 0.91,
+        "home_defence_strength": 1.15,
+        "away_attack_strength": 1.09,
+        "away_defence_strength": 1.11,
         "league_home_goals": 1.89,
         "league_away_goals": 1.45,
-        "summary": "Modellen forventer 1.57 mål til Hamburger SV mod 1.59 til FC Schalke 04; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+        "summary": "Modellen forventer 1.82 mål til TSG 1899 Hoffenheim mod 1.89 til 1. FC Union Berlin; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
       },
       "uncertain": false
     }
@@ -119,19 +119,19 @@
       "tier": "bold"
     },
     {
-      "date": "2026-12-12",
-      "match": "SC Paderborn 07 vs SV 07 Elversberg",
-      "selection": "SV 07 Elversberg",
-      "probability": 0.3331,
-      "favorite_probability": 0.4311,
+      "date": "2026-12-19",
+      "match": "Watford FC vs Bolton Wanderers FC",
+      "selection": "Bolton Wanderers FC",
+      "probability": 0.3311,
+      "favorite_probability": 0.4338,
       "tier": "bold"
     },
     {
-      "date": "2026-12-12",
-      "match": "FC Utrecht vs Fortuna Sittard",
-      "selection": "Fortuna Sittard",
-      "probability": 0.3171,
-      "favorite_probability": 0.456,
+      "date": "2026-12-19",
+      "match": "SBV Excelsior vs AZ",
+      "selection": "SBV Excelsior",
+      "probability": 0.3275,
+      "favorite_probability": 0.4095,
       "tier": "bold"
     }
   ],
@@ -142,70 +142,102 @@
       {
         "type": "single",
         "stake_kr": 40,
-        "combined_probability": 0.7773,
+        "combined_probability": 0.8264,
         "legs": [
           {
-            "date": "2026-12-13",
-            "match": "Real Madrid CF vs CA Osasuna",
-            "selection": "Real Madrid CF",
-            "probability": 0.7773
+            "date": "2026-12-19",
+            "match": "FC Bayern München vs SV Werder Bremen",
+            "selection": "FC Bayern München",
+            "probability": 0.8264
           }
         ]
       },
       {
         "type": "double",
         "stake_kr": 20,
-        "combined_probability": 0.3022,
+        "combined_probability": 0.315,
         "legs": [
           {
-            "date": "2026-12-13",
-            "match": "Real Madrid CF vs CA Osasuna",
-            "selection": "Real Madrid CF",
-            "probability": 0.7773
+            "date": "2026-12-19",
+            "match": "FC Bayern München vs SV Werder Bremen",
+            "selection": "FC Bayern München",
+            "probability": 0.8264
           },
           {
-            "date": "2026-12-12",
-            "match": "Borussia Mönchengladbach vs Eintracht Frankfurt",
-            "selection": "Borussia Mönchengladbach",
-            "probability": 0.3888
+            "date": "2026-12-19",
+            "match": "Norwich City FC vs Wolves",
+            "selection": "Wolves",
+            "probability": 0.3812
+          }
+        ]
+      },
+      {
+        "type": "triple",
+        "stake_kr": 5,
+        "combined_probability": 0.1042,
+        "legs": [
+          {
+            "date": "2026-12-19",
+            "match": "FC Bayern München vs SV Werder Bremen",
+            "selection": "FC Bayern München",
+            "probability": 0.8264
+          },
+          {
+            "date": "2026-12-19",
+            "match": "Nott'm Forest vs Everton",
+            "selection": "Draw",
+            "probability": 0.3309
+          },
+          {
+            "date": "2026-12-19",
+            "match": "Norwich City FC vs Wolves",
+            "selection": "Wolves",
+            "probability": 0.3812
           }
         ]
       },
       {
         "type": "single",
-        "stake_kr": 20,
-        "combined_probability": 0.3888,
+        "stake_kr": 15,
+        "combined_probability": 0.3812,
         "legs": [
           {
-            "date": "2026-12-12",
-            "match": "Borussia Mönchengladbach vs Eintracht Frankfurt",
-            "selection": "Borussia Mönchengladbach",
-            "probability": 0.3888
+            "date": "2026-12-19",
+            "match": "Norwich City FC vs Wolves",
+            "selection": "Wolves",
+            "probability": 0.3812
           }
         ]
       }
     ]
   },
-  "smart_double": {
-    "combined_probability": 0.3022,
-    "expected_odds_90": 2.98,
-    "note": null,
+  "smart_double": null,
+  "smart_triple": {
+    "combined_probability": 0.1042,
+    "expected_odds_90": 8.63,
+    "note": "Value leg is probability-based until bookmaker odds are available.",
     "legs": [
       {
         "role": "solid",
-        "date": "2026-12-13",
-        "match": "Real Madrid CF vs CA Osasuna",
-        "selection": "Real Madrid CF",
-        "probability": 0.7773
+        "date": "2026-12-19",
+        "match": "FC Bayern München vs SV Werder Bremen",
+        "selection": "FC Bayern München",
+        "probability": 0.8264
+      },
+      {
+        "role": "value",
+        "date": "2026-12-19",
+        "match": "Nott'm Forest vs Everton",
+        "selection": "Draw",
+        "probability": 0.3309
       },
       {
         "role": "surprise",
-        "date": "2026-12-12",
-        "match": "Borussia Mönchengladbach vs Eintracht Frankfurt",
-        "selection": "Borussia Mönchengladbach",
-        "probability": 0.3888
+        "date": "2026-12-19",
+        "match": "Norwich City FC vs Wolves",
+        "selection": "Wolves",
+        "probability": 0.3812
       }
     ]
-  },
-  "smart_triple": null
+  }
 }
