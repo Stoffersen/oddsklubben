@@ -93,7 +93,7 @@ class TrophyMatrixTests(unittest.TestCase):
         self.assertRegex(css, r"\.mobile-trophy-matrix th:first-child\{[^}]*position:sticky")
         self.assertIn("app/styles.css?v=20261212-program", page)
         self.assertIn("app/styles.css?v=20261212-program", sw)
-        self.assertIn("oddsklubben-shell-v127", sw)
+        self.assertIn("oddsklubben-shell-v129", sw)
 
 
 if __name__ == "__main__":
