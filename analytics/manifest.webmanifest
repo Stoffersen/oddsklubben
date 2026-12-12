@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Oddsklubben Analytics",
+  "short_name": "OK Analytics",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#163d27",
+  "background_color": "#f4f1e8",
+  "icons": [
+    {
+      "src": "../assets/oddsklub_logo.jpg",
+      "sizes": "any",
+      "type": "image/jpeg"
+    }
+  ]
+}

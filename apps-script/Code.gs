@@ -20,7 +20,7 @@ const MAX_SCAN_ROWS = 489;
 
 function doGet(e) {
   try {
-    if (e && e.parameter && e.parameter.action === 'analytics') return analytics_(e);
+    if (e && e.parameter && e.parameter.action === 'analytics') return json_({ok:false,error:'Brug Analytics v2'});
     const props = PropertiesService.getScriptProperties();
     const spreadsheetId = props.getProperty('SPREADSHEET_ID');
     const ss = spreadsheetId ? SpreadsheetApp.openById(spreadsheetId) : SpreadsheetApp.getActiveSpreadsheet();
@@ -84,10 +84,9 @@ function readSavedEntries_(sheet) {
 function doPost(e) {
   try {
     const payload = JSON.parse((e && e.postData && e.postData.contents) || '{}');
-    if (payload && payload.type === 'app_log') {
-      logAppEvent_(payload);
-      return json_({ok:true,status:'logged'});
-    }
+    if (payload && payload.type === 'analytics_v2_event') return analyticsV2Event_(payload);
+    if (payload && payload.type === 'analytics_v2_read') return analyticsV2Read_(payload);
+    if (payload && payload.type === 'app_log') return json_({ok:true,status:'retired'});
     const normalized = normalizePayload_(payload);
     const rows = buildRows_(normalized);
     const props = PropertiesService.getScriptProperties();
@@ -296,4 +295,55 @@ function analytics_(e) {
   recent = rows.slice(-50).reverse().map(function(r){var ts=r[0] instanceof Date?r[0]:new Date(r[0]);return {time:ts&&!isNaN(ts.getTime())?ts.toISOString():'',event:String(r[1]||''),page:String(r[2]||'')}});
   var pageList=Object.keys(pages).map(function(k){return {page:k,count:pages[k]}}).sort(function(a,b){return b.count-a.count});
   return json_({ok:true,total:rows.length,unique:Object.keys(unique).length,today:today,last7:last7,last30:last30,pages:pageList,recent:recent});
+}
+
+// Analytics v2 is isolated from round-entry data. Configure a PRIVATE separate spreadsheet.
+const ANALYTICS_V2_PAGES=['forside','rundeindtastning','aktuel-stilling','saesonprogram','spilforslag','all-time','pokaler','profiler','rom','spillere','ture','regler','website','skaeve','andet'];
+const ANALYTICS_V2_REGIONS=['Hovedstaden','Sjælland','Syddanmark','Midtjylland','Nordjylland','Udlandet','Ikke angivet'];
+function analyticsV2Sheet_(){
+  const id=PropertiesService.getScriptProperties().getProperty('ANALYTICS_SPREADSHEET_ID');
+  if(!id)throw new Error('Statistik er ikke konfigureret');
+  const ss=SpreadsheetApp.openById(id);
+  const sheet=ss.getSheetByName('Analytics');
+  if(!sheet)throw new Error('Analytics-fanen mangler');
+  return sheet;
+}
+function analyticsV2Event_(p){
+  const events=['app_open','page_view','active_time'];
+  if(!events.includes(p.event)||!ANALYTICS_V2_PAGES.includes(p.page)||!['iOS','Android','Computer/andet'].includes(p.device)||!ANALYTICS_V2_REGIONS.includes(p.region)||! /^[a-f0-9-]{32,36}$/i.test(String(p.installation))||! /^[a-f0-9-]{32,36}$/i.test(String(p.session)))return json_({ok:false,error:'Ugyldig hændelse'});
+  const seconds=p.event==='active_time'?Number(p.seconds):0;
+  if(!Number.isInteger(seconds)||seconds<0||seconds>1800)return json_({ok:false,error:'Ugyldig varighed'});
+  const lock=LockService.getScriptLock();lock.waitLock(5000);
+  try{analyticsV2Sheet_().appendRow([new Date(),p.event,p.page,p.installation,p.session,p.device,p.region,seconds]);return json_({ok:true})}finally{lock.releaseLock()}
+}
+function analyticsV2Summary_(rows,now,days){
+  const cutoff=now-days*86400000,ids=new Set(),sessions=new Set(),devices={},regions={},pages={},daily={};let opens=0,views=0,seconds=0;
+  rows.forEach(r=>{const t=new Date(r[0]).getTime();if(!Number.isFinite(t)||t<cutoff||t>now)return;
+    const event=String(r[1]),page=String(r[2]),id=String(r[3]),session=String(r[4]),device=String(r[5]),region=String(r[6]);
+    if(!['app_open','page_view','active_time'].includes(event))return;
+    if(id)ids.add(id);if(session)sessions.add(session);
+    if(event==='app_open'){opens++;const day=Utilities.formatDate(new Date(t),'Europe/Copenhagen','yyyy-MM-dd');daily[day]=(daily[day]||0)+1;devices[device]=(devices[device]||0)+1;regions[region]=(regions[region]||0)+1}
+    if(event==='page_view'){views++;pages[page]=(pages[page]||0)+1}
+    if(event==='active_time')seconds+=Math.min(1800,Math.max(0,Number(r[7])||0));
+  });
+  const list=o=>Object.keys(o).map(k=>({name:k,count:o[k]})).sort((a,b)=>b.count-a.count);
+  return {ok:true,days,opens,views,unique:ids.size,sessions:sessions.size,averageSeconds:sessions.size?Math.round(seconds/sessions.size):0,pages:list(pages),devices:list(devices),regions:list(regions),daily:Object.keys(daily).sort().map(k=>({name:k,count:daily[k]}))};
+}
+function analyticsV2Read_(p){
+  const expected=PropertiesService.getScriptProperties().getProperty('ADMIN_ANALYTICS_KEY')||'';
+  if(expected.length<20||String(p.key||'')!==expected)return json_({ok:false,error:'Adgang afvist'});
+  const days=[7,30,90].includes(Number(p.days))?Number(p.days):30,sheet=analyticsV2Sheet_(),n=sheet.getLastRow();
+  return json_(analyticsV2Summary_(n>1?sheet.getRange(2,1,n-1,8).getValues():[],Date.now(),days));
+}
+function analyticsV2Prune(){
+  const lock=LockService.getScriptLock();lock.waitLock(10000);
+  try{const sheet=analyticsV2Sheet_(),n=sheet.getLastRow();if(n<2)return;const rows=sheet.getRange(2,1,n-1,1).getValues(),cutoff=Date.now()-90*86400000;
+    for(let i=rows.length-1;i>=0;){if(new Date(rows[i][0]).getTime()>=cutoff){i--;continue}let end=i;while(i>=0&&!(new Date(rows[i][0]).getTime()>=cutoff))i--;sheet.deleteRows(i+3,end-i)}
+  }finally{lock.releaseLock()}
+}
+function setupAnalyticsV2(){
+  const id=PropertiesService.getScriptProperties().getProperty('ANALYTICS_SPREADSHEET_ID');if(!id)throw new Error('Angiv separat privat regneark');
+  const ss=SpreadsheetApp.openById(id);if(id===PropertiesService.getScriptProperties().getProperty('SPREADSHEET_ID'))throw new Error('Brug separat regneark');
+  const sheet=ss.getSheetByName('Analytics')||ss.insertSheet('Analytics');if(sheet.getLastRow()===0)sheet.appendRow(['Tidspunkt','Hændelse','Side','Installation','Session','Enhed','Landsdel','Sekunder']);
+  if(!ScriptApp.getProjectTriggers().some(t=>t.getHandlerFunction()==='analyticsV2Prune'))ScriptApp.newTrigger('analyticsV2Prune').timeBased().everyDays(1).create();
 }
