@@ -35,13 +35,15 @@ function updateHomeNextRound_(){
   var note=panel.querySelector("small");
   if(top)top.textContent="Uge "+round.w;
   var matches=Array.isArray(round.m)?round.m:[];
-  if(title)title.textContent=(round.r||"Sæsonprogram")+(matches.length?" · "+matches.join(" · "):"");
+  var secondary=panel.querySelector(".next-round-match");
+  if(title)title.textContent=matches.length?matches[0]:(round.r||"Sæsonprogram");
+  if(secondary){secondary.textContent=matches.slice(1).join("\n");secondary.hidden=matches.length<2;}
   var details=[];
   if(Array.isArray(round.toto)&&round.toto.length)details.push("Toto Cup · "+round.toto.join(" · "));
-  if(round.allFree)details.push("Fri Odds · alle");
-  else if(round.free)details.push("Fri Odds · "+round.free);
-  if(extra){extra.textContent=details.join(" · ");extra.hidden=!details.length}
-  if(note)note.textContent="Sæson 2026/27 · fra sæsonprogrammet";
+  if(round.allFree)details.push("Fri Odds: alle");
+  else if(round.free)details.push("Fri Odds: "+round.free);
+  if(extra){extra.textContent=details.join("\n");extra.hidden=!details.length}
+  if(note)note.textContent=matches.length?(round.r||""):"";
 }
 function names(match){return match.split(" – ").filter(n=>players[n]).map(n=>players[n])}
 function moneyField(name){return `<div class="player"><label>${players[name]||name}</label><input data-kind="money" data-player="${name}" inputmode="decimal" placeholder="Kr" aria-label="Gevinst ${name}"></div>`}

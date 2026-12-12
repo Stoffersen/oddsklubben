@@ -25,7 +25,7 @@ class MobileHomeSmoke(unittest.TestCase):
     def test_matches_archive_has_return_to_app(self):
         page=(ROOT/"index.html").read_text(encoding="utf-8")
         trips=(ROOT/"ture.html").read_text(encoding="utf-8")
-        self.assertIn('href="ture.html">🏟️ Kampe vi har set',page)
+        self.assertIn('href="ture.html" class="home-menu-row"',page)
         section=trips.split('id="arkiv"',1)[1]
         self.assertNotIn('class="archive-app-back"',section[:260])
         self.assertIn('class="archive-app-back" href="index.html"',trips)
@@ -37,9 +37,15 @@ class MobileHomeSmoke(unittest.TestCase):
     def test_home_links_to_all_matches_seen(self):
         page=(ROOT/"index.html").read_text(encoding="utf-8")
         trips=(ROOT/"ture.html").read_text(encoding="utf-8")
-        players='<a class="home-secondary" href="spillere.html">⚽ Spillere vi har set</a>'
-        matches='<a class="home-secondary" href="ture.html">🏟️ Kampe vi har set</a>'
-        self.assertIn(players+matches,page)
+        players='<a href="spillere.html" class="home-menu-row">'
+        matches='<a href="ture.html" class="home-menu-row">'
+        self.assertIn(players,page)
+        self.assertIn(matches,page)
+        self.assertLess(page.index(matches),page.index(players))
+        self.assertIn('id="homeSeasonTitle"',page)
+        self.assertIn('id="homeClubTitle"',page)
+        self.assertLess(page.index('class="next-round"'),page.index('id="openEntry"'))
+        self.assertLess(page.index('id="openEntry"'),page.index('id="homeSeasonTitle"'))
         self.assertIn('id="arkiv"',trips)
         self.assertIn('DEN KOMPLETTE LISTE',trips)
 
