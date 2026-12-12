@@ -189,5 +189,11 @@ class MobileHomeSmoke(unittest.TestCase):
         self.assertIsNotNone(script)
         self.assertIn(script.group(),worker)
 
+    def test_equal_home_match_typography_and_larger_logo(self):
+        page=(ROOT/"index.html").read_text(encoding="utf-8")
+        self.assertIn('#home .next-round>strong,#home .next-round-match{font-size:',page)
+        self.assertIn('#home .home-brand .club-logo{width:81px;height:81px;',page)
+        self.assertIn('#home .home-brand>div{min-width:0}',page)
+
 if __name__=="__main__":
     unittest.main()
