@@ -19,7 +19,7 @@
       }
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-18",
       "match": "FC Bayern München vs SV Werder Bremen",
       "selection": "FC Bayern München",
       "probability": 0.8264,
@@ -36,7 +36,7 @@
       }
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "match": "Rio Ave FC vs Sport Lisboa e Benfica",
       "selection": "Sport Lisboa e Benfica",
       "probability": 0.824,
@@ -73,7 +73,7 @@
       "uncertain": false
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "match": "1. FC Union Berlin vs TSG 1899 Hoffenheim",
       "selection": "TSG 1899 Hoffenheim",
       "probability": 0.3783,
@@ -183,7 +183,7 @@
             "probability": 0.8532
           },
           {
-            "date": "2026-12-19",
+            "date": "2026-12-20",
             "match": "Nott'm Forest vs Everton",
             "selection": "Draw",
             "probability": 0.3309
@@ -226,7 +226,7 @@
       },
       {
         "role": "value",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "match": "Nott'm Forest vs Everton",
         "selection": "Draw",
         "probability": 0.3309
