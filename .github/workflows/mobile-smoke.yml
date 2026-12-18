@@ -10,6 +10,7 @@ on:
       - 'tests/test_mobile_home_smoke.py'
       - 'tests/test_saksespark.py'
       - 'tests/test_golden_cage.py'
+      - 'tests/test_android_intro_browser.cjs'
       - '.github/workflows/mobile-smoke.yml'
   workflow_dispatch:
 permissions:
@@ -26,3 +27,6 @@ jobs:
       - run: python -m unittest discover -s tests -p 'test_mobile_home_smoke.py' -v
       - run: python -m unittest discover -s tests -p 'test_saksespark.py' -v
       - run: python -m unittest discover -s tests -p 'test_golden_cage.py' -v
+
+      - name: Verify startup in Android mobile Chrome emulation
+        run: node tests/test_android_intro_browser.cjs
