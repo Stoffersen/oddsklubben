@@ -195,5 +195,23 @@ class MobileHomeSmoke(unittest.TestCase):
         self.assertIn('#home .home-brand .club-logo{width:81px;height:81px;',page)
         self.assertIn('#home .home-brand>div{min-width:0}',page)
 
+    def test_intro_is_cached_optional_and_not_looped(self):
+        page=(ROOT/"index.html").read_text(encoding="utf-8")
+        worker=(ROOT/"sw.js").read_text(encoding="utf-8")
+        intro=page.split('<script id="appIntroScript">',1)[1].split('</script>',1)[0]
+        self.assertLess(page.index('id="appIntro"'),page.index('id="home"'))
+        self.assertIn('id="appIntro" hidden',page)
+        self.assertIn('muted playsinline',page)
+        self.assertNotRegex(page,r'<video[^>]*\bloop\b')
+        self.assertIn('sessionStorage.getItem(key)',intro)
+        self.assertIn('prefers-reduced-motion: reduce',intro)
+        self.assertIn('video.addEventListener("ended",finish)',intro)
+        self.assertIn('skip.addEventListener("click",finish)',intro)
+        self.assertIn('setTimeout(finish,2200)',intro)
+        self.assertIn('playback.catch(finish)',intro)
+        self.assertIn('./assets/oddsklubben-intro.mp4?v=1',intro)
+        self.assertIn('./assets/oddsklubben-intro.mp4?v=1',worker)
+        self.assertEqual((ROOT/"assets/oddsklubben-intro.mp4").read_bytes()[4:8],b"ftyp")
+
 if __name__=="__main__":
     unittest.main()
