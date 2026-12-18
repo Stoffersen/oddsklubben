@@ -199,25 +199,24 @@ class MobileHomeSmoke(unittest.TestCase):
     def test_intro_lifecycle_behavior(self):
         subprocess.run(["node", str(ROOT/"tests/test_intro_lifecycle.cjs"), str(ROOT/"index.html")], check=True)
 
-    def test_intro_uses_an_animated_image_and_restarts_on_reopen(self):
+    def test_intro_draws_original_frames_and_restarts_on_reopen(self):
         page=(ROOT/"index.html").read_text(encoding="utf-8")
         worker=(ROOT/"sw.js").read_text(encoding="utf-8")
         intro=page.split('<script id="appIntroScript">',1)[1].split('</script>',1)[0]
         self.assertLess(page.index('id="appIntro"'),page.index('id="home"'))
         self.assertIn('id="appIntro" hidden',page)
+        self.assertIn('id="appIntroCanvas" width="400" height="400"',page)
         self.assertNotIn('<video',page)
-        self.assertIn('document.createElement("img")',intro)
-        self.assertIn('prefers-reduced-motion: reduce',intro)
+        self.assertIn('ctx.drawImage',intro)
+        self.assertIn('frames=110, frameMs=50',intro)
         self.assertIn('visibilitychange',intro)
         self.assertIn('elapsed>=700',intro)
         self.assertIn('nav.type==="back_forward"',intro)
-        self.assertIn('run.fallback||reduced?1500:5500',intro)
         self.assertIn('oddsklubben-intro-update-reload',page)
-        self.assertIn('./assets/oddsklubben-intro.webp?v=2',worker)
-        self.assertIn('./assets/oddsklubben-intro-still.jpg?v=2',worker)
-        data=(ROOT/"assets/oddsklubben-intro.webp").read_bytes()
-        self.assertEqual(data[8:12],b"WEBP")
-        self.assertIn(b"ANIM",data)
+        for i in range(6):
+            name=f"intro-frames-{i}.jpg"
+            self.assertIn("./assets/"+name+"?v=3",worker)
+            self.assertEqual((ROOT/"assets"/name).read_bytes()[:2],b"\xff\xd8")
 
 if __name__=="__main__":
     unittest.main()

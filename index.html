@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#163d27"><title>Oddsklubben</title><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Oddsklubben"><link rel="apple-touch-icon" href="assets/oddsklub_logo_clean.jpg"><link rel="stylesheet" href="app/styles.css?v=20261212-program"><style>
-#appIntro[hidden]{display:none}#appIntro{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;background:#020b08;opacity:1;transition:opacity .22s ease}#appIntro.is-ending{opacity:0;pointer-events:none}#appIntroMedia{width:100%;height:100%;display:grid;place-items:center}#appIntroMedia img{display:block;width:100%;height:100%;max-width:100vw;max-height:100vh;object-fit:contain}#skipAppIntro{position:absolute;bottom:calc(20px + env(safe-area-inset-bottom,0px));right:20px;padding:10px 15px;border:1px solid #718a7c;border-radius:20px;color:#fff;background:#081c13;cursor:pointer;font:inherit;font-size:14px}#skipAppIntro:focus-visible{outline:2px solid white;outline-offset:3px}
+#appIntro[hidden]{display:none}#appIntro{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;background:#020b08;opacity:1;transition:opacity .22s ease}#appIntro.is-ending{opacity:0;pointer-events:none}#appIntroMedia{width:100%;height:100%;display:grid;place-items:center}#appIntroMedia canvas{display:block;width:100%;height:100%;max-width:100vw;max-height:100vh;object-fit:contain}#skipAppIntro{position:absolute;bottom:calc(20px + env(safe-area-inset-bottom,0px));right:20px;padding:10px 15px;border:1px solid #718a7c;border-radius:20px;color:#fff;background:#081c13;cursor:pointer;font:inherit;font-size:14px}#skipAppIntro:focus-visible{outline:2px solid white;outline-offset:3px}
 
 #openRomeTrip{background:#e9a23b;color:#352408;border:1px solid #c7892a;box-shadow:0 3px 9px #8f5b1920;padding:14px 12px;line-height:1.35}#openRomeTrip[hidden]{display:none}#openRomeTrip small{display:block;font-weight:600;font-size:12px;margin-top:3px}.rome-trip-page{min-height:100vh;background:#f4f1e8;padding:22px 16px 76px;color:#163d27}.rome-trip-page[hidden]{display:none}.rome-trip-shell{max-width:520px;margin:auto}.rome-trip-hero{color:#163d27;margin:8px 0 14px;padding:0}.rome-trip-hero h1{font-size:24px;line-height:1.2;margin:0 0 6px}.rome-trip-hero p{margin:0;color:#506253;font-size:14px;line-height:1.45}.rome-trip-card{background:white;border:1px solid #d5ded3;border-radius:16px;margin:12px 0;padding:16px;box-shadow:0 3px 12px #163d2708}.rome-trip-card h2{font-size:18px;margin:0 0 12px}.rome-trip-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px}.rome-trip-status{font-size:12px;font-weight:800;color:#287046;white-space:nowrap}.rome-flight{border-top:1px solid #e6e9e3;padding:12px 0}.rome-flight small,.rome-trip-note{font-size:13px;color:#506253;line-height:1.5}.rome-flight-times{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;margin:8px 0}.rome-flight-times>div:last-child{text-align:right}.rome-flight-times strong{display:block;font-size:25px;font-variant-numeric:tabular-nums}.rome-flight-times span{font-size:13px}.rome-match{text-align:center;background:#f3f5ef;border-radius:12px;padding:16px 8px;margin:6px 0 12px}.rome-match strong{font-size:20px;display:block;margin-bottom:8px}.rome-trip-card p{line-height:1.5;margin:8px 0}.rome-trip-card a{color:#163d27;font-weight:700;text-decoration:underline;text-underline-offset:3px}.rome-trip-pending{border-left:4px solid #e9a23b}.rome-trip-shell .back-home{margin-bottom:8px}
  
@@ -8,24 +8,27 @@
 #home{align-items:flex-start;padding:clamp(22px,6vw,34px) 20px 24px}#home .grouped-home{max-width:460px;text-align:left}#home .home-brand{display:flex;align-items:center;gap:14px;margin:14px 0 24px}#home .home-brand>div{min-width:0}#home .home-brand .club-logo{width:81px;height:81px;object-fit:contain;background:#fff;border:1px solid #d5ded3;border-radius:14px;margin:0;flex-shrink:0}#home .home-brand h1{font-size:clamp(23px,6.6vw,31px);line-height:1.15;letter-spacing:-.4px;margin:0;color:#163d27}#home .home-brand p{font-size:11px;letter-spacing:.04em;text-transform:uppercase;font-weight:750;margin:4px 0 0;color:#506253}#home .next-round{padding:16px;border-radius:21px;border-color:#d5ded3;box-shadow:none;margin:0 0 18px}#home .next-round-top{margin-bottom:10px}#home .next-round-top span{font-size:11px;letter-spacing:.16em;color:#163d27}#home .next-round-top b{text-transform:uppercase;background:#e6ede3;padding:6px 9px}#home .next-round>strong,#home .next-round-match{font-size:clamp(18px,4.8vw,22px);font-weight:750;line-height:1.35;color:#163d27;white-space:pre-line;overflow-wrap:anywhere}#home .next-round-match{margin-top:5px}#home .next-round-line{font-size:14px;font-weight:500;line-height:1.4;white-space:pre-line;color:#506253;margin-top:7px}#home .next-round>small{font-size:11px;margin:5px 0 0;padding:0;border:0;color:#506253}#home .next-round>small:empty{display:none}#home #openEntry{display:flex;align-items:center;justify-content:space-between;margin:16px 0 0;padding:16px;font:inherit;font-weight:800;font-size:17px;text-align:left;border-radius:14px;min-height:50px}#home .home-menu-group{margin:0 0 20px}#home .home-menu-group h2{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#506253;margin:0 0 9px;font-weight:800}#home .home-menu-list{border:1px solid #d5ded3;border-radius:16px;background:#fff;overflow:hidden;padding:0 15px}#home .home-menu-row{width:100%;display:flex;align-items:center;gap:12px;min-height:48px;padding:12px 0;border:0;background:transparent;color:#163d27;font:inherit;font-size:16px;font-weight:750;text-decoration:none;text-align:left}#home .home-menu-row+.home-menu-row{border-top:1px solid #d5ded3}#home .home-icon{width:20px;height:20px;flex-shrink:0}#home .home-chevron{margin-left:auto;font-size:24px;line-height:1;font-weight:400;color:#506253}#home #openEntry .home-chevron{color:#fff}#home #openRomeTrip{display:flex;align-items:center;gap:12px;background:#faf4e8;color:#163d27;border:1px solid #e8d8ba;box-shadow:none;border-radius:16px;padding:13px;text-align:left;margin:0 0 10px;font:inherit;font-weight:750;font-size:16px}#home #openRomeTrip[hidden]{display:none}#home .home-trip-icon{width:36px;height:36px;background:#fae3b2;border-radius:10px;display:grid;place-items:center;color:#79531b;flex-shrink:0}#home .home-trip-copy small{color:#506253;font-size:13px;font-weight:500;margin-top:4px}#home .home-utility{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 16px;padding-top:5px;font-size:12px;color:#506253}#home .home-utility a{color:inherit;text-decoration:underline}#home .home-utility .install-app{width:auto;margin:0;padding:8px 0;font-size:12px}#home .home-menu-row:focus-visible,#home #openEntry:focus-visible,#home #openRomeTrip:focus-visible{outline:2px solid #a47730;outline-offset:-3px}
 .program-match.program-match-result{display:flex;align-items:center;justify-content:space-between;gap:12px}.program-match-result>strong{min-width:0;overflow-wrap:anywhere}.program-score{flex-shrink:0;font-size:17px;font-weight:800;font-variant-numeric:tabular-nums;color:#163d27;background:#e1e9df;border-radius:8px;padding:4px 8px;min-width:45px;text-align:center}.program-score.missing{color:#68756a;background:transparent;font-weight:500}
 </style></head>
-<body><div id="appIntro" hidden role="dialog" aria-modal="true" aria-label="Oddsklubben intro"><div id="appIntroMedia" aria-hidden="true"></div><button id="skipAppIntro" type="button">Spring over</button></div><script id="appIntroScript">
+<body><div id="appIntro" hidden role="dialog" aria-modal="true" aria-label="Oddsklubben intro"><div id="appIntroMedia" aria-hidden="true"><canvas id="appIntroCanvas" width="400" height="400"></canvas></div><button id="skipAppIntro" type="button">Spring over</button></div><script id="appIntroScript">
 (function(){
-  var splash=document.getElementById("appIntro"),skip=document.getElementById("skipAppIntro"),host=document.getElementById("appIntroMedia");
-  var animated="./assets/oddsklubben-intro.webp?v=2", still="./assets/oddsklubben-intro-still.jpg?v=2";
+  var splash=document.getElementById("appIntro"),skip=document.getElementById("skipAppIntro");
+  var canvas=document.getElementById("appIntroCanvas");
   var reloadKey="oddsklubben-intro-update-reload", active=null, hiddenAt=0, leaving=false;
-  var reduced=window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var size=400, perSheet=20, cols=4, frames=110, frameMs=50, sheetCount=6;
   function showIntro(){
     if(active || document.hidden)return;
-    var run={done:false,img:document.createElement("img"),startTimer:null,endTimer:null,objectUrl:null,fallback:false};
+    var ctx=canvas.getContext("2d");
+    if(!ctx || !window.requestAnimationFrame)return;
+    var run={done:false,startTimer:null,watchdog:null,raf:null,images:[],loaded:0,firstTime:null,current:-1};
     active=run;window.oddsklubbenIntroActive=true;
     splash.classList.remove("is-ending");splash.hidden=false;
-    run.img.alt="";host.appendChild(run.img);
+    ctx.fillStyle="#020b08";ctx.fillRect(0,0,size,size);
     function finish(immediate){
       if(run.done)return;
-      run.done=true;clearTimeout(run.startTimer);clearTimeout(run.endTimer);
+      run.done=true;clearTimeout(run.startTimer);clearTimeout(run.watchdog);
+      if(run.raf!==null)cancelAnimationFrame(run.raf);
       function close(){
-        if(run.img.parentNode)run.img.parentNode.removeChild(run.img);
-        if(run.objectUrl)URL.revokeObjectURL(run.objectUrl);
+        run.images.forEach(function(img){img.onload=null;img.onerror=null;});
+        run.images.length=0;ctx.clearRect(0,0,size,size);
         splash.hidden=true;active=null;window.oddsklubbenIntroActive=false;
         window.dispatchEvent(new Event("oddsklubben-intro-ended"));
       }
@@ -33,27 +36,35 @@
       splash.classList.add("is-ending");setTimeout(close,220);
     }
     run.finish=finish;
-    function loadStill(){
-      if(run.done)return;
-      if(run.fallback){finish(false);return;}
-      run.fallback=true;run.img.src=still;
+    function draw(frame){
+      if(frame===run.current)return;
+      var local=frame%perSheet;
+      ctx.drawImage(run.images[Math.floor(frame/perSheet)],(local%cols)*size,Math.floor(local/cols)*size,size,size,0,0,size,size);
+      run.current=frame;
     }
-    run.img.onload=function(){
+    function tick(time){
       if(run.done)return;
-      clearTimeout(run.startTimer);clearTimeout(run.endTimer);
-      run.endTimer=setTimeout(function(){finish(false);},run.fallback||reduced?1500:5500);
-    };
-    run.img.onerror=loadStill;
-    run.startTimer=setTimeout(function(){finish(false);},4500);
-    var url=reduced?still:animated;
-    // A new blob URL restarts the animated image without media autoplay permissions.
-    if(window.fetch && window.URL && URL.createObjectURL){
-      var request=window.caches?caches.match(url).catch(function(){return null;}).then(function(cached){return cached||fetch(url);}):fetch(url);
-      request.then(function(response){if(!response.ok)throw new Error("Intro unavailable");return response.blob();}).then(function(blob){
-        if(run.done)return;
-        run.objectUrl=URL.createObjectURL(blob);run.img.src=run.objectUrl;
-      }).catch(function(){if(!run.done)run.img.src=url;});
-    }else run.img.src=url;
+      if(run.firstTime===null)run.firstTime=time;
+      var elapsed=time-run.firstTime;
+      draw(Math.min(frames-1,Math.floor(elapsed/frameMs)));
+      if(elapsed>=frames*frameMs){finish(false);return;}
+      run.raf=requestAnimationFrame(tick);
+    }
+    function loaded(){
+      if(run.done)return;
+      run.loaded++;
+      if(run.loaded!==sheetCount)return;
+      clearTimeout(run.startTimer);
+      draw(0);run.watchdog=setTimeout(function(){finish(false);},7000);
+      run.raf=requestAnimationFrame(tick);
+    }
+    // Static JPEG frame sheets + explicit frame drawing: no animated-image or video autoplay policy.
+    run.startTimer=setTimeout(function(){finish(false);},6000);
+    for(var i=0;i<sheetCount;i++){
+      var img=new Image();
+      run.images.push(img);img.onload=loaded;img.onerror=function(){finish(false);};
+      img.src="./assets/intro-frames-"+i+".jpg?v=3";
+    }
   }
   skip.addEventListener("click",function(){if(active)active.finish(false);});
   splash.addEventListener("keydown",function(e){if(e.key==="Escape"&&active)active.finish(false);});
