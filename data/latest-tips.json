@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 14:46 UTC",
+  "updated": "2026-12-18 14:33 UTC",
   "favorites": [
     {
       "date": "2026-12-20",
@@ -19,23 +19,6 @@
       }
     },
     {
-      "date": "2026-12-18",
-      "match": "FC Bayern München vs SV Werder Bremen",
-      "selection": "FC Bayern München",
-      "probability": 0.8264,
-      "explanation": {
-        "home_expected_goals": 3.38,
-        "away_expected_goals": 0.96,
-        "home_attack_strength": 1.9,
-        "home_defence_strength": 0.84,
-        "away_attack_strength": 0.79,
-        "away_defence_strength": 0.94,
-        "league_home_goals": 1.89,
-        "league_away_goals": 1.45,
-        "summary": "Modellen forventer 3.38 mål til FC Bayern München mod 0.96 til SV Werder Bremen; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
-      }
-    },
-    {
       "date": "2026-12-21",
       "match": "Rio Ave FC vs Sport Lisboa e Benfica",
       "selection": "Sport Lisboa e Benfica",
@@ -50,6 +33,23 @@
         "league_home_goals": 1.46,
         "league_away_goals": 1.23,
         "summary": "Modellen forventer 3.04 mål til Sport Lisboa e Benfica mod 0.76 til Rio Ave FC; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "match": "FC Barcelona vs Real Sociedad de Fútbol",
+      "selection": "FC Barcelona",
+      "probability": 0.7883,
+      "explanation": {
+        "home_expected_goals": 3.04,
+        "away_expected_goals": 0.96,
+        "home_attack_strength": 1.74,
+        "home_defence_strength": 0.73,
+        "away_attack_strength": 1.12,
+        "away_defence_strength": 1.07,
+        "league_home_goals": 1.63,
+        "league_away_goals": 1.18,
+        "summary": "Modellen forventer 3.04 mål til FC Barcelona mod 0.96 til Real Sociedad de Fútbol; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       }
     }
   ],
