@@ -1,4 +1,5 @@
 import re
+import subprocess
 import unittest
 from pathlib import Path
 
@@ -195,23 +196,28 @@ class MobileHomeSmoke(unittest.TestCase):
         self.assertIn('#home .home-brand .club-logo{width:81px;height:81px;',page)
         self.assertIn('#home .home-brand>div{min-width:0}',page)
 
-    def test_intro_is_cached_optional_and_not_looped(self):
+    def test_intro_lifecycle_behavior(self):
+        subprocess.run(["node", str(ROOT/"tests/test_intro_lifecycle.cjs"), str(ROOT/"index.html")], check=True)
+
+    def test_intro_uses_an_animated_image_and_restarts_on_reopen(self):
         page=(ROOT/"index.html").read_text(encoding="utf-8")
         worker=(ROOT/"sw.js").read_text(encoding="utf-8")
         intro=page.split('<script id="appIntroScript">',1)[1].split('</script>',1)[0]
         self.assertLess(page.index('id="appIntro"'),page.index('id="home"'))
         self.assertIn('id="appIntro" hidden',page)
-        self.assertIn('muted playsinline',page)
-        self.assertNotRegex(page,r'<video[^>]*\bloop\b')
-        self.assertIn('sessionStorage.getItem(key)',intro)
+        self.assertNotIn('<video',page)
+        self.assertIn('document.createElement("img")',intro)
         self.assertIn('prefers-reduced-motion: reduce',intro)
-        self.assertIn('video.addEventListener("ended",finish)',intro)
-        self.assertIn('skip.addEventListener("click",finish)',intro)
-        self.assertIn('setTimeout(finish,2200)',intro)
-        self.assertIn('playback.catch(finish)',intro)
-        self.assertIn('./assets/oddsklubben-intro.mp4?v=1',intro)
-        self.assertIn('./assets/oddsklubben-intro.mp4?v=1',worker)
-        self.assertEqual((ROOT/"assets/oddsklubben-intro.mp4").read_bytes()[4:8],b"ftyp")
+        self.assertIn('visibilitychange',intro)
+        self.assertIn('elapsed>=700',intro)
+        self.assertIn('nav.type==="back_forward"',intro)
+        self.assertIn('run.fallback||reduced?1500:5500',intro)
+        self.assertIn('oddsklubben-intro-update-reload',page)
+        self.assertIn('./assets/oddsklubben-intro.webp?v=2',worker)
+        self.assertIn('./assets/oddsklubben-intro-still.jpg?v=2',worker)
+        data=(ROOT/"assets/oddsklubben-intro.webp").read_bytes()
+        self.assertEqual(data[8:12],b"WEBP")
+        self.assertIn(b"ANIM",data)
 
 if __name__=="__main__":
     unittest.main()
