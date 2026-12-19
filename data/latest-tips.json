@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 14:33 UTC",
+  "updated": "2026-12-19 13:44 UTC",
   "favorites": [
     {
       "date": "2026-12-20",
@@ -55,24 +55,6 @@
   ],
   "upsets": [
     {
-      "date": "2026-12-19",
-      "match": "Norwich City FC vs Wolves",
-      "selection": "Wolves",
-      "probability": 0.3812,
-      "explanation": {
-        "home_expected_goals": 1.68,
-        "away_expected_goals": 1.66,
-        "home_attack_strength": 1.07,
-        "home_defence_strength": 1.09,
-        "away_attack_strength": 1.25,
-        "away_defence_strength": 1.07,
-        "league_home_goals": 1.47,
-        "league_away_goals": 1.22,
-        "summary": "Modellen forventer 1.66 mål til Wolves mod 1.68 til Norwich City FC; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
-      },
-      "uncertain": false
-    },
-    {
       "date": "2026-12-20",
       "match": "1. FC Union Berlin vs TSG 1899 Hoffenheim",
       "selection": "TSG 1899 Hoffenheim",
@@ -107,17 +89,27 @@
         "summary": "Modellen forventer 1.58 mål til Club Atlético de Madrid mod 1.61 til RC Celta de Vigo; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
       },
       "uncertain": false
+    },
+    {
+      "date": "2026-12-26",
+      "match": "Queens Park Rangers FC vs Bristol City FC",
+      "selection": "Bristol City FC",
+      "probability": 0.3771,
+      "explanation": {
+        "home_expected_goals": 1.54,
+        "away_expected_goals": 1.53,
+        "home_attack_strength": 1.04,
+        "home_defence_strength": 1.18,
+        "away_attack_strength": 1.07,
+        "away_defence_strength": 1.02,
+        "league_home_goals": 1.47,
+        "league_away_goals": 1.22,
+        "summary": "Modellen forventer 1.53 mål til Bristol City FC mod 1.54 til Queens Park Rangers FC; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
+      },
+      "uncertain": false
     }
   ],
   "bold_upsets": [
-    {
-      "date": "2026-12-19",
-      "match": "Watford FC vs Bolton Wanderers FC",
-      "selection": "Bolton Wanderers FC",
-      "probability": 0.3311,
-      "favorite_probability": 0.4338,
-      "tier": "bold"
-    },
     {
       "date": "2026-12-20",
       "match": "Go Ahead Eagles vs AFC Ajax",
@@ -127,11 +119,19 @@
       "tier": "bold"
     },
     {
-      "date": "2026-12-19",
-      "match": "SBV Excelsior vs AZ",
-      "selection": "SBV Excelsior",
-      "probability": 0.3275,
-      "favorite_probability": 0.4095,
+      "date": "2026-12-20",
+      "match": "Venezia FC vs AC Monza",
+      "selection": "Venezia FC",
+      "probability": 0.3159,
+      "favorite_probability": 0.4563,
+      "tier": "bold"
+    },
+    {
+      "date": "2026-12-20",
+      "match": "Feyenoord Rotterdam vs FC Twente '65",
+      "selection": "FC Twente '65",
+      "probability": 0.312,
+      "favorite_probability": 0.4722,
       "tier": "bold"
     }
   ],
@@ -155,7 +155,7 @@
       {
         "type": "double",
         "stake_kr": 20,
-        "combined_probability": 0.3253,
+        "combined_probability": 0.3228,
         "legs": [
           {
             "date": "2026-12-20",
@@ -164,17 +164,17 @@
             "probability": 0.8532
           },
           {
-            "date": "2026-12-19",
-            "match": "Norwich City FC vs Wolves",
-            "selection": "Wolves",
-            "probability": 0.3812
+            "date": "2026-12-20",
+            "match": "1. FC Union Berlin vs TSG 1899 Hoffenheim",
+            "selection": "TSG 1899 Hoffenheim",
+            "probability": 0.3783
           }
         ]
       },
       {
         "type": "triple",
         "stake_kr": 5,
-        "combined_probability": 0.1076,
+        "combined_probability": 0.1068,
         "legs": [
           {
             "date": "2026-12-20",
@@ -189,23 +189,23 @@
             "probability": 0.3309
           },
           {
-            "date": "2026-12-19",
-            "match": "Norwich City FC vs Wolves",
-            "selection": "Wolves",
-            "probability": 0.3812
+            "date": "2026-12-20",
+            "match": "1. FC Union Berlin vs TSG 1899 Hoffenheim",
+            "selection": "TSG 1899 Hoffenheim",
+            "probability": 0.3783
           }
         ]
       },
       {
         "type": "single",
         "stake_kr": 15,
-        "combined_probability": 0.3812,
+        "combined_probability": 0.3783,
         "legs": [
           {
-            "date": "2026-12-19",
-            "match": "Norwich City FC vs Wolves",
-            "selection": "Wolves",
-            "probability": 0.3812
+            "date": "2026-12-20",
+            "match": "1. FC Union Berlin vs TSG 1899 Hoffenheim",
+            "selection": "TSG 1899 Hoffenheim",
+            "probability": 0.3783
           }
         ]
       }
@@ -213,8 +213,8 @@
   },
   "smart_double": null,
   "smart_triple": {
-    "combined_probability": 0.1076,
-    "expected_odds_90": 8.36,
+    "combined_probability": 0.1068,
+    "expected_odds_90": 8.43,
     "note": "Value leg is probability-based until bookmaker odds are available.",
     "legs": [
       {
@@ -233,10 +233,10 @@
       },
       {
         "role": "surprise",
-        "date": "2026-12-19",
-        "match": "Norwich City FC vs Wolves",
-        "selection": "Wolves",
-        "probability": 0.3812
+        "date": "2026-12-20",
+        "match": "1. FC Union Berlin vs TSG 1899 Hoffenheim",
+        "selection": "TSG 1899 Hoffenheim",
+        "probability": 0.3783
       }
     ]
   }
