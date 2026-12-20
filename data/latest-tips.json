@@ -1,23 +1,6 @@
 {
-  "updated": "2026-12-19 13:44 UTC",
+  "updated": "2026-12-20 13:58 UTC",
   "favorites": [
-    {
-      "date": "2026-12-20",
-      "match": "PSV vs PEC Zwolle",
-      "selection": "PSV",
-      "probability": 0.8532,
-      "explanation": {
-        "home_expected_goals": 4.23,
-        "away_expected_goals": 1.31,
-        "home_attack_strength": 1.7,
-        "home_defence_strength": 0.97,
-        "away_attack_strength": 0.88,
-        "away_defence_strength": 1.4,
-        "league_home_goals": 1.78,
-        "league_away_goals": 1.54,
-        "summary": "Modellen forventer 4.23 mål til PSV mod 1.31 til PEC Zwolle; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
-      }
-    },
     {
       "date": "2026-12-21",
       "match": "Rio Ave FC vs Sport Lisboa e Benfica",
@@ -36,60 +19,24 @@
       }
     },
     {
-      "date": "2026-12-20",
-      "match": "FC Barcelona vs Real Sociedad de Fútbol",
-      "selection": "FC Barcelona",
-      "probability": 0.7883,
+      "date": "2026-12-27",
+      "match": "FC Porto vs CD Nacional",
+      "selection": "FC Porto",
+      "probability": 0.7059,
       "explanation": {
-        "home_expected_goals": 3.04,
-        "away_expected_goals": 0.96,
-        "home_attack_strength": 1.74,
-        "home_defence_strength": 0.73,
-        "away_attack_strength": 1.12,
-        "away_defence_strength": 1.07,
-        "league_home_goals": 1.63,
-        "league_away_goals": 1.18,
-        "summary": "Modellen forventer 3.04 mål til FC Barcelona mod 0.96 til Real Sociedad de Fútbol; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+        "home_expected_goals": 1.82,
+        "away_expected_goals": 0.46,
+        "home_attack_strength": 1.26,
+        "home_defence_strength": 0.52,
+        "away_attack_strength": 0.72,
+        "away_defence_strength": 0.99,
+        "league_home_goals": 1.46,
+        "league_away_goals": 1.23,
+        "summary": "Modellen forventer 1.82 mål til FC Porto mod 0.46 til CD Nacional; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       }
     }
   ],
   "upsets": [
-    {
-      "date": "2026-12-20",
-      "match": "1. FC Union Berlin vs TSG 1899 Hoffenheim",
-      "selection": "TSG 1899 Hoffenheim",
-      "probability": 0.3783,
-      "explanation": {
-        "home_expected_goals": 1.89,
-        "away_expected_goals": 1.82,
-        "home_attack_strength": 0.91,
-        "home_defence_strength": 1.15,
-        "away_attack_strength": 1.09,
-        "away_defence_strength": 1.11,
-        "league_home_goals": 1.89,
-        "league_away_goals": 1.45,
-        "summary": "Modellen forventer 1.82 mål til TSG 1899 Hoffenheim mod 1.89 til 1. FC Union Berlin; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
-      },
-      "uncertain": false
-    },
-    {
-      "date": "2026-12-20",
-      "match": "RC Celta de Vigo vs Club Atlético de Madrid",
-      "selection": "Club Atlético de Madrid",
-      "probability": 0.3773,
-      "explanation": {
-        "home_expected_goals": 1.61,
-        "away_expected_goals": 1.58,
-        "home_attack_strength": 1.03,
-        "home_defence_strength": 1.16,
-        "away_attack_strength": 1.16,
-        "away_defence_strength": 0.96,
-        "league_home_goals": 1.63,
-        "league_away_goals": 1.18,
-        "summary": "Modellen forventer 1.58 mål til Club Atlético de Madrid mod 1.61 til RC Celta de Vigo; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
-      },
-      "uncertain": false
-    },
     {
       "date": "2026-12-26",
       "match": "Queens Park Rangers FC vs Bristol City FC",
@@ -111,27 +58,27 @@
   ],
   "bold_upsets": [
     {
-      "date": "2026-12-20",
-      "match": "Go Ahead Eagles vs AFC Ajax",
-      "selection": "Go Ahead Eagles",
-      "probability": 0.3214,
-      "favorite_probability": 0.4489,
+      "date": "2026-12-27",
+      "match": "Man United vs Nott'm Forest",
+      "selection": "Nott'm Forest",
+      "probability": 0.3493,
+      "favorite_probability": 0.4337,
       "tier": "bold"
     },
     {
-      "date": "2026-12-20",
-      "match": "Venezia FC vs AC Monza",
-      "selection": "Venezia FC",
-      "probability": 0.3159,
-      "favorite_probability": 0.4563,
+      "date": "2026-12-27",
+      "match": "GD Estoril Praia vs FC Alverca",
+      "selection": "FC Alverca",
+      "probability": 0.315,
+      "favorite_probability": 0.4332,
       "tier": "bold"
     },
     {
-      "date": "2026-12-20",
-      "match": "Feyenoord Rotterdam vs FC Twente '65",
-      "selection": "FC Twente '65",
-      "probability": 0.312,
-      "favorite_probability": 0.4722,
+      "date": "2026-12-26",
+      "match": "Sheffield United FC vs Middlesbrough FC",
+      "selection": "Sheffield United FC",
+      "probability": 0.3092,
+      "favorite_probability": 0.4513,
       "tier": "bold"
     }
   ],
@@ -142,102 +89,70 @@
       {
         "type": "single",
         "stake_kr": 40,
-        "combined_probability": 0.8532,
+        "combined_probability": 0.824,
         "legs": [
           {
-            "date": "2026-12-20",
-            "match": "PSV vs PEC Zwolle",
-            "selection": "PSV",
-            "probability": 0.8532
+            "date": "2026-12-21",
+            "match": "Rio Ave FC vs Sport Lisboa e Benfica",
+            "selection": "Sport Lisboa e Benfica",
+            "probability": 0.824
           }
         ]
       },
       {
         "type": "double",
         "stake_kr": 20,
-        "combined_probability": 0.3228,
+        "combined_probability": 0.3108,
         "legs": [
           {
-            "date": "2026-12-20",
-            "match": "PSV vs PEC Zwolle",
-            "selection": "PSV",
-            "probability": 0.8532
+            "date": "2026-12-21",
+            "match": "Rio Ave FC vs Sport Lisboa e Benfica",
+            "selection": "Sport Lisboa e Benfica",
+            "probability": 0.824
           },
           {
-            "date": "2026-12-20",
-            "match": "1. FC Union Berlin vs TSG 1899 Hoffenheim",
-            "selection": "TSG 1899 Hoffenheim",
-            "probability": 0.3783
-          }
-        ]
-      },
-      {
-        "type": "triple",
-        "stake_kr": 5,
-        "combined_probability": 0.1068,
-        "legs": [
-          {
-            "date": "2026-12-20",
-            "match": "PSV vs PEC Zwolle",
-            "selection": "PSV",
-            "probability": 0.8532
-          },
-          {
-            "date": "2026-12-20",
-            "match": "Nott'm Forest vs Everton",
-            "selection": "Draw",
-            "probability": 0.3309
-          },
-          {
-            "date": "2026-12-20",
-            "match": "1. FC Union Berlin vs TSG 1899 Hoffenheim",
-            "selection": "TSG 1899 Hoffenheim",
-            "probability": 0.3783
+            "date": "2026-12-26",
+            "match": "Queens Park Rangers FC vs Bristol City FC",
+            "selection": "Bristol City FC",
+            "probability": 0.3771
           }
         ]
       },
       {
         "type": "single",
-        "stake_kr": 15,
-        "combined_probability": 0.3783,
+        "stake_kr": 20,
+        "combined_probability": 0.3771,
         "legs": [
           {
-            "date": "2026-12-20",
-            "match": "1. FC Union Berlin vs TSG 1899 Hoffenheim",
-            "selection": "TSG 1899 Hoffenheim",
-            "probability": 0.3783
+            "date": "2026-12-26",
+            "match": "Queens Park Rangers FC vs Bristol City FC",
+            "selection": "Bristol City FC",
+            "probability": 0.3771
           }
         ]
       }
     ]
   },
-  "smart_double": null,
-  "smart_triple": {
-    "combined_probability": 0.1068,
-    "expected_odds_90": 8.43,
-    "note": "Value leg is probability-based until bookmaker odds are available.",
+  "smart_double": {
+    "combined_probability": 0.3108,
+    "expected_odds_90": 2.9,
+    "note": null,
     "legs": [
       {
         "role": "solid",
-        "date": "2026-12-20",
-        "match": "PSV vs PEC Zwolle",
-        "selection": "PSV",
-        "probability": 0.8532
-      },
-      {
-        "role": "value",
-        "date": "2026-12-20",
-        "match": "Nott'm Forest vs Everton",
-        "selection": "Draw",
-        "probability": 0.3309
+        "date": "2026-12-21",
+        "match": "Rio Ave FC vs Sport Lisboa e Benfica",
+        "selection": "Sport Lisboa e Benfica",
+        "probability": 0.824
       },
       {
         "role": "surprise",
-        "date": "2026-12-20",
-        "match": "1. FC Union Berlin vs TSG 1899 Hoffenheim",
-        "selection": "TSG 1899 Hoffenheim",
-        "probability": 0.3783
+        "date": "2026-12-26",
+        "match": "Queens Park Rangers FC vs Bristol City FC",
+        "selection": "Bristol City FC",
+        "probability": 0.3771
       }
     ]
-  }
+  },
+  "smart_triple": null
 }
