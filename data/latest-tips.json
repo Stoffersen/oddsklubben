@@ -1,23 +1,6 @@
 {
-  "updated": "2026-12-20 13:58 UTC",
+  "updated": "2026-12-21 17:25 UTC",
   "favorites": [
-    {
-      "date": "2026-12-21",
-      "match": "Rio Ave FC vs Sport Lisboa e Benfica",
-      "selection": "Sport Lisboa e Benfica",
-      "probability": 0.824,
-      "explanation": {
-        "home_expected_goals": 0.76,
-        "away_expected_goals": 3.04,
-        "home_attack_strength": 0.78,
-        "home_defence_strength": 1.44,
-        "away_attack_strength": 1.71,
-        "away_defence_strength": 0.67,
-        "league_home_goals": 1.46,
-        "league_away_goals": 1.23,
-        "summary": "Modellen forventer 3.04 mål til Sport Lisboa e Benfica mod 0.76 til Rio Ave FC; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
-      }
-    },
     {
       "date": "2026-12-27",
       "match": "FC Porto vs CD Nacional",
@@ -89,26 +72,26 @@
       {
         "type": "single",
         "stake_kr": 40,
-        "combined_probability": 0.824,
+        "combined_probability": 0.7059,
         "legs": [
           {
-            "date": "2026-12-21",
-            "match": "Rio Ave FC vs Sport Lisboa e Benfica",
-            "selection": "Sport Lisboa e Benfica",
-            "probability": 0.824
+            "date": "2026-12-27",
+            "match": "FC Porto vs CD Nacional",
+            "selection": "FC Porto",
+            "probability": 0.7059
           }
         ]
       },
       {
         "type": "double",
         "stake_kr": 20,
-        "combined_probability": 0.3108,
+        "combined_probability": 0.2662,
         "legs": [
           {
-            "date": "2026-12-21",
-            "match": "Rio Ave FC vs Sport Lisboa e Benfica",
-            "selection": "Sport Lisboa e Benfica",
-            "probability": 0.824
+            "date": "2026-12-27",
+            "match": "FC Porto vs CD Nacional",
+            "selection": "FC Porto",
+            "probability": 0.7059
           },
           {
             "date": "2026-12-26",
@@ -134,16 +117,16 @@
     ]
   },
   "smart_double": {
-    "combined_probability": 0.3108,
-    "expected_odds_90": 2.9,
+    "combined_probability": 0.2662,
+    "expected_odds_90": 3.38,
     "note": null,
     "legs": [
       {
         "role": "solid",
-        "date": "2026-12-21",
-        "match": "Rio Ave FC vs Sport Lisboa e Benfica",
-        "selection": "Sport Lisboa e Benfica",
-        "probability": 0.824
+        "date": "2026-12-27",
+        "match": "FC Porto vs CD Nacional",
+        "selection": "FC Porto",
+        "probability": 0.7059
       },
       {
         "role": "surprise",
