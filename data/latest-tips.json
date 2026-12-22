@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 17:25 UTC",
+  "updated": "2026-12-22 15:27 UTC",
   "favorites": [
     {
       "date": "2026-12-27",
@@ -49,19 +49,19 @@
       "tier": "bold"
     },
     {
-      "date": "2026-12-27",
-      "match": "GD Estoril Praia vs FC Alverca",
-      "selection": "FC Alverca",
-      "probability": 0.315,
-      "favorite_probability": 0.4332,
+      "date": "2026-12-29",
+      "match": "Wrexham AFC vs Blackburn Rovers FC",
+      "selection": "Blackburn Rovers FC",
+      "probability": 0.3338,
+      "favorite_probability": 0.42,
       "tier": "bold"
     },
     {
-      "date": "2026-12-26",
-      "match": "Sheffield United FC vs Middlesbrough FC",
-      "selection": "Sheffield United FC",
-      "probability": 0.3092,
-      "favorite_probability": 0.4513,
+      "date": "2026-12-29",
+      "match": "Watford FC vs Wolves",
+      "selection": "Watford FC",
+      "probability": 0.3289,
+      "favorite_probability": 0.4285,
       "tier": "bold"
     }
   ],
