@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-22 15:27 UTC",
+  "updated": "2026-12-23 15:23 UTC",
   "favorites": [
     {
       "date": "2026-12-27",
       "match": "FC Porto vs CD Nacional",
       "selection": "FC Porto",
-      "probability": 0.7059,
+      "probability": 0.7064,
       "explanation": {
-        "home_expected_goals": 1.82,
+        "home_expected_goals": 1.83,
         "away_expected_goals": 0.46,
-        "home_attack_strength": 1.26,
+        "home_attack_strength": 1.27,
         "home_defence_strength": 0.52,
         "away_attack_strength": 0.72,
         "away_defence_strength": 0.99,
         "league_home_goals": 1.46,
         "league_away_goals": 1.23,
-        "summary": "Modellen forventer 1.82 mål til FC Porto mod 0.46 til CD Nacional; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+        "summary": "Modellen forventer 1.83 mål til FC Porto mod 0.46 til CD Nacional; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       }
     }
   ],
@@ -37,9 +37,53 @@
         "summary": "Modellen forventer 1.53 mål til Bristol City FC mod 1.54 til Queens Park Rangers FC; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
       },
       "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "match": "Ipswich vs Chelsea",
+      "selection": "Chelsea",
+      "probability": 0.3771,
+      "explanation": {
+        "home_expected_goals": 1.5,
+        "away_expected_goals": 1.5,
+        "home_attack_strength": 0.91,
+        "home_defence_strength": 1.06,
+        "away_attack_strength": 1.14,
+        "away_defence_strength": 1.09,
+        "league_home_goals": 1.52,
+        "league_away_goals": 1.24,
+        "summary": "Modellen forventer 1.50 mål til Chelsea mod 1.50 til Ipswich; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
+      },
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "match": "Aston Villa vs Liverpool",
+      "selection": "Liverpool",
+      "probability": 0.3737,
+      "explanation": {
+        "home_expected_goals": 1.58,
+        "away_expected_goals": 1.54,
+        "home_attack_strength": 1.03,
+        "home_defence_strength": 1.05,
+        "away_attack_strength": 1.18,
+        "away_defence_strength": 1.01,
+        "league_home_goals": 1.52,
+        "league_away_goals": 1.24,
+        "summary": "Modellen forventer 1.54 mål til Liverpool mod 1.58 til Aston Villa; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
+      },
+      "uncertain": false
     }
   ],
   "bold_upsets": [
+    {
+      "date": "2026-12-30",
+      "match": "Newcastle vs Nott'm Forest",
+      "selection": "Newcastle",
+      "probability": 0.3519,
+      "favorite_probability": 0.4355,
+      "tier": "bold"
+    },
     {
       "date": "2026-12-27",
       "match": "Man United vs Nott'm Forest",
@@ -55,14 +99,6 @@
       "probability": 0.3338,
       "favorite_probability": 0.42,
       "tier": "bold"
-    },
-    {
-      "date": "2026-12-29",
-      "match": "Watford FC vs Wolves",
-      "selection": "Watford FC",
-      "probability": 0.3289,
-      "favorite_probability": 0.4285,
-      "tier": "bold"
     }
   ],
   "model_80kr_portfolio": {
@@ -72,26 +108,26 @@
       {
         "type": "single",
         "stake_kr": 40,
-        "combined_probability": 0.7059,
+        "combined_probability": 0.7064,
         "legs": [
           {
             "date": "2026-12-27",
             "match": "FC Porto vs CD Nacional",
             "selection": "FC Porto",
-            "probability": 0.7059
+            "probability": 0.7064
           }
         ]
       },
       {
         "type": "double",
         "stake_kr": 20,
-        "combined_probability": 0.2662,
+        "combined_probability": 0.2664,
         "legs": [
           {
             "date": "2026-12-27",
             "match": "FC Porto vs CD Nacional",
             "selection": "FC Porto",
-            "probability": 0.7059
+            "probability": 0.7064
           },
           {
             "date": "2026-12-26",
@@ -117,7 +153,7 @@
     ]
   },
   "smart_double": {
-    "combined_probability": 0.2662,
+    "combined_probability": 0.2664,
     "expected_odds_90": 3.38,
     "note": null,
     "legs": [
@@ -126,7 +162,7 @@
         "date": "2026-12-27",
         "match": "FC Porto vs CD Nacional",
         "selection": "FC Porto",
-        "probability": 0.7059
+        "probability": 0.7064
       },
       {
         "role": "surprise",
