@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 15:16 UTC",
+  "updated": "2026-12-25 15:25 UTC",
   "favorites": [
     {
       "date": "2026-12-27",
@@ -16,6 +16,23 @@
         "league_home_goals": 1.46,
         "league_away_goals": 1.23,
         "summary": "Modellen forventer 1.83 mål til FC Porto mod 0.46 til CD Nacional; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "match": "Southampton FC vs Cardiff City FC",
+      "selection": "Southampton FC",
+      "probability": 0.6945,
+      "explanation": {
+        "home_expected_goals": 2.17,
+        "away_expected_goals": 0.77,
+        "home_attack_strength": 1.38,
+        "home_defence_strength": 0.76,
+        "away_attack_strength": 0.83,
+        "away_defence_strength": 1.07,
+        "league_home_goals": 1.47,
+        "league_away_goals": 1.22,
+        "summary": "Modellen forventer 2.17 mål til Southampton FC mod 0.77 til Cardiff City FC; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       }
     }
   ],
