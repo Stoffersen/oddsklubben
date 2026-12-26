@@ -2,7 +2,7 @@
   "updated": "2026-12-25 15:25 UTC",
   "favorites": [
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "match": "FC Porto vs CD Nacional",
       "selection": "FC Porto",
       "probability": 0.7064,
@@ -128,7 +128,7 @@
         "combined_probability": 0.7064,
         "legs": [
           {
-            "date": "2026-12-27",
+            "date": "2026-12-28",
             "match": "FC Porto vs CD Nacional",
             "selection": "FC Porto",
             "probability": 0.7064
@@ -141,7 +141,7 @@
         "combined_probability": 0.2664,
         "legs": [
           {
-            "date": "2026-12-27",
+            "date": "2026-12-28",
             "match": "FC Porto vs CD Nacional",
             "selection": "FC Porto",
             "probability": 0.7064
@@ -176,7 +176,7 @@
     "legs": [
       {
         "role": "solid",
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "match": "FC Porto vs CD Nacional",
         "selection": "FC Porto",
         "probability": 0.7064
