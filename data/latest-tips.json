@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-25 15:25 UTC",
+  "updated": "2026-12-26 14:34 UTC",
   "favorites": [
+    {
+      "date": "2027-01-02",
+      "match": "Arsenal vs Ipswich",
+      "selection": "Arsenal",
+      "probability": 0.7169,
+      "explanation": {
+        "home_expected_goals": 2.43,
+        "away_expected_goals": 0.87,
+        "home_attack_strength": 1.27,
+        "home_defence_strength": 0.63,
+        "away_attack_strength": 1.12,
+        "away_defence_strength": 1.26,
+        "league_home_goals": 1.52,
+        "league_away_goals": 1.24,
+        "summary": "Modellen forventer 2.43 mål til Arsenal mod 0.87 til Ipswich; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+      }
+    },
     {
       "date": "2026-12-28",
       "match": "FC Porto vs CD Nacional",
@@ -37,24 +54,6 @@
     }
   ],
   "upsets": [
-    {
-      "date": "2026-12-26",
-      "match": "Queens Park Rangers FC vs Bristol City FC",
-      "selection": "Bristol City FC",
-      "probability": 0.3771,
-      "explanation": {
-        "home_expected_goals": 1.54,
-        "away_expected_goals": 1.53,
-        "home_attack_strength": 1.04,
-        "home_defence_strength": 1.18,
-        "away_attack_strength": 1.07,
-        "away_defence_strength": 1.02,
-        "league_home_goals": 1.47,
-        "league_away_goals": 1.22,
-        "summary": "Modellen forventer 1.53 mål til Bristol City FC mod 1.54 til Queens Park Rangers FC; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
-      },
-      "uncertain": false
-    },
     {
       "date": "2026-12-30",
       "match": "Ipswich vs Chelsea",
@@ -110,11 +109,11 @@
       "tier": "bold"
     },
     {
-      "date": "2026-12-29",
-      "match": "Wrexham AFC vs Blackburn Rovers FC",
-      "selection": "Blackburn Rovers FC",
-      "probability": 0.3338,
-      "favorite_probability": 0.42,
+      "date": "2027-01-02",
+      "match": "Lille OSC vs RC Strasbourg Alsace",
+      "selection": "RC Strasbourg Alsace",
+      "probability": 0.3381,
+      "favorite_probability": 0.4224,
       "tier": "bold"
     }
   ],
@@ -125,31 +124,31 @@
       {
         "type": "single",
         "stake_kr": 40,
-        "combined_probability": 0.7064,
+        "combined_probability": 0.7169,
         "legs": [
           {
-            "date": "2026-12-28",
-            "match": "FC Porto vs CD Nacional",
-            "selection": "FC Porto",
-            "probability": 0.7064
+            "date": "2027-01-02",
+            "match": "Arsenal vs Ipswich",
+            "selection": "Arsenal",
+            "probability": 0.7169
           }
         ]
       },
       {
         "type": "double",
         "stake_kr": 20,
-        "combined_probability": 0.2664,
+        "combined_probability": 0.2703,
         "legs": [
           {
-            "date": "2026-12-28",
-            "match": "FC Porto vs CD Nacional",
-            "selection": "FC Porto",
-            "probability": 0.7064
+            "date": "2027-01-02",
+            "match": "Arsenal vs Ipswich",
+            "selection": "Arsenal",
+            "probability": 0.7169
           },
           {
-            "date": "2026-12-26",
-            "match": "Queens Park Rangers FC vs Bristol City FC",
-            "selection": "Bristol City FC",
+            "date": "2026-12-30",
+            "match": "Ipswich vs Chelsea",
+            "selection": "Chelsea",
             "probability": 0.3771
           }
         ]
@@ -160,9 +159,9 @@
         "combined_probability": 0.3771,
         "legs": [
           {
-            "date": "2026-12-26",
-            "match": "Queens Park Rangers FC vs Bristol City FC",
-            "selection": "Bristol City FC",
+            "date": "2026-12-30",
+            "match": "Ipswich vs Chelsea",
+            "selection": "Chelsea",
             "probability": 0.3771
           }
         ]
@@ -170,22 +169,22 @@
     ]
   },
   "smart_double": {
-    "combined_probability": 0.2664,
-    "expected_odds_90": 3.38,
+    "combined_probability": 0.2703,
+    "expected_odds_90": 3.33,
     "note": null,
     "legs": [
       {
         "role": "solid",
-        "date": "2026-12-28",
-        "match": "FC Porto vs CD Nacional",
-        "selection": "FC Porto",
-        "probability": 0.7064
+        "date": "2027-01-02",
+        "match": "Arsenal vs Ipswich",
+        "selection": "Arsenal",
+        "probability": 0.7169
       },
       {
         "role": "surprise",
-        "date": "2026-12-26",
-        "match": "Queens Park Rangers FC vs Bristol City FC",
-        "selection": "Bristol City FC",
+        "date": "2026-12-30",
+        "match": "Ipswich vs Chelsea",
+        "selection": "Chelsea",
         "probability": 0.3771
       }
     ]
