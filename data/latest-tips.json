@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 14:34 UTC",
+  "updated": "2026-12-27 15:00 UTC",
   "favorites": [
     {
       "date": "2027-01-02",
@@ -36,24 +36,42 @@
       }
     },
     {
-      "date": "2027-01-01",
-      "match": "Southampton FC vs Cardiff City FC",
-      "selection": "Southampton FC",
-      "probability": 0.6945,
+      "date": "2027-01-03",
+      "match": "FC Internazionale Milano vs US Sassuolo Calcio",
+      "selection": "FC Internazionale Milano",
+      "probability": 0.7025,
       "explanation": {
-        "home_expected_goals": 2.17,
-        "away_expected_goals": 0.77,
-        "home_attack_strength": 1.38,
-        "home_defence_strength": 0.76,
-        "away_attack_strength": 0.83,
-        "away_defence_strength": 1.07,
-        "league_home_goals": 1.47,
-        "league_away_goals": 1.22,
-        "summary": "Modellen forventer 2.17 mål til Southampton FC mod 0.77 til Cardiff City FC; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+        "home_expected_goals": 2.58,
+        "away_expected_goals": 1.06,
+        "home_attack_strength": 1.85,
+        "home_defence_strength": 0.94,
+        "away_attack_strength": 0.92,
+        "away_defence_strength": 1.06,
+        "league_home_goals": 1.32,
+        "league_away_goals": 1.21,
+        "summary": "Modellen forventer 2.58 mål til FC Internazionale Milano mod 1.06 til US Sassuolo Calcio; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       }
     }
   ],
   "upsets": [
+    {
+      "date": "2027-01-03",
+      "match": "RC Celta de Vigo vs RC Deportivo La Coruña",
+      "selection": "RC Celta de Vigo",
+      "probability": 0.3806,
+      "explanation": {
+        "home_expected_goals": 1.57,
+        "away_expected_goals": 1.57,
+        "home_attack_strength": 1.03,
+        "home_defence_strength": 1.16,
+        "away_attack_strength": 1.15,
+        "away_defence_strength": 0.94,
+        "league_home_goals": 1.63,
+        "league_away_goals": 1.18,
+        "summary": "Modellen forventer 1.57 mål til RC Celta de Vigo mod 1.57 til RC Deportivo La Coruña; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+      },
+      "uncertain": false
+    },
     {
       "date": "2026-12-30",
       "match": "Ipswich vs Chelsea",
@@ -101,19 +119,19 @@
       "tier": "bold"
     },
     {
-      "date": "2026-12-27",
-      "match": "Man United vs Nott'm Forest",
-      "selection": "Nott'm Forest",
-      "probability": 0.3493,
-      "favorite_probability": 0.4337,
-      "tier": "bold"
-    },
-    {
       "date": "2027-01-02",
       "match": "Lille OSC vs RC Strasbourg Alsace",
       "selection": "RC Strasbourg Alsace",
       "probability": 0.3381,
       "favorite_probability": 0.4224,
+      "tier": "bold"
+    },
+    {
+      "date": "2026-12-29",
+      "match": "Wrexham AFC vs Blackburn Rovers FC",
+      "selection": "Blackburn Rovers FC",
+      "probability": 0.3338,
+      "favorite_probability": 0.42,
       "tier": "bold"
     }
   ],
@@ -137,7 +155,7 @@
       {
         "type": "double",
         "stake_kr": 20,
-        "combined_probability": 0.2703,
+        "combined_probability": 0.2728,
         "legs": [
           {
             "date": "2027-01-02",
@@ -146,31 +164,31 @@
             "probability": 0.7169
           },
           {
-            "date": "2026-12-30",
-            "match": "Ipswich vs Chelsea",
-            "selection": "Chelsea",
-            "probability": 0.3771
+            "date": "2027-01-03",
+            "match": "RC Celta de Vigo vs RC Deportivo La Coruña",
+            "selection": "RC Celta de Vigo",
+            "probability": 0.3806
           }
         ]
       },
       {
         "type": "single",
         "stake_kr": 20,
-        "combined_probability": 0.3771,
+        "combined_probability": 0.3806,
         "legs": [
           {
-            "date": "2026-12-30",
-            "match": "Ipswich vs Chelsea",
-            "selection": "Chelsea",
-            "probability": 0.3771
+            "date": "2027-01-03",
+            "match": "RC Celta de Vigo vs RC Deportivo La Coruña",
+            "selection": "RC Celta de Vigo",
+            "probability": 0.3806
           }
         ]
       }
     ]
   },
   "smart_double": {
-    "combined_probability": 0.2703,
-    "expected_odds_90": 3.33,
+    "combined_probability": 0.2728,
+    "expected_odds_90": 3.3,
     "note": null,
     "legs": [
       {
@@ -182,10 +200,10 @@
       },
       {
         "role": "surprise",
-        "date": "2026-12-30",
-        "match": "Ipswich vs Chelsea",
-        "selection": "Chelsea",
-        "probability": 0.3771
+        "date": "2027-01-03",
+        "match": "RC Celta de Vigo vs RC Deportivo La Coruña",
+        "selection": "RC Celta de Vigo",
+        "probability": 0.3806
       }
     ]
   },
