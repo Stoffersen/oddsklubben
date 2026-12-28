@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 15:00 UTC",
+  "updated": "2026-12-28 18:20 UTC",
   "favorites": [
     {
       "date": "2027-01-02",
@@ -19,23 +19,6 @@
       }
     },
     {
-      "date": "2026-12-28",
-      "match": "FC Porto vs CD Nacional",
-      "selection": "FC Porto",
-      "probability": 0.7064,
-      "explanation": {
-        "home_expected_goals": 1.83,
-        "away_expected_goals": 0.46,
-        "home_attack_strength": 1.27,
-        "home_defence_strength": 0.52,
-        "away_attack_strength": 0.72,
-        "away_defence_strength": 0.99,
-        "league_home_goals": 1.46,
-        "league_away_goals": 1.23,
-        "summary": "Modellen forventer 1.83 mål til FC Porto mod 0.46 til CD Nacional; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
-      }
-    },
-    {
       "date": "2027-01-03",
       "match": "FC Internazionale Milano vs US Sassuolo Calcio",
       "selection": "FC Internazionale Milano",
@@ -50,6 +33,23 @@
         "league_home_goals": 1.32,
         "league_away_goals": 1.21,
         "summary": "Modellen forventer 2.58 mål til FC Internazionale Milano mod 1.06 til US Sassuolo Calcio; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "match": "Real Madrid CF vs Getafe CF",
+      "selection": "Real Madrid CF",
+      "probability": 0.6962,
+      "explanation": {
+        "home_expected_goals": 1.94,
+        "away_expected_goals": 0.59,
+        "home_attack_strength": 1.5,
+        "home_defence_strength": 0.81,
+        "away_attack_strength": 0.61,
+        "away_defence_strength": 0.79,
+        "league_home_goals": 1.63,
+        "league_away_goals": 1.18,
+        "summary": "Modellen forventer 1.94 mål til Real Madrid CF mod 0.59 til Getafe CF; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       }
     }
   ],
