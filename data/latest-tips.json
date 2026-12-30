@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 16:08 UTC",
+  "updated": "2026-12-30 15:44 UTC",
   "favorites": [
     {
       "date": "2027-01-02",
@@ -55,6 +55,24 @@
   ],
   "upsets": [
     {
+      "date": "2027-01-06",
+      "match": "US Sassuolo Calcio vs Udinese Calcio",
+      "selection": "Udinese Calcio",
+      "probability": 0.3809,
+      "explanation": {
+        "home_expected_goals": 1.8,
+        "away_expected_goals": 1.76,
+        "home_attack_strength": 1.14,
+        "home_defence_strength": 1.11,
+        "away_attack_strength": 1.31,
+        "away_defence_strength": 1.2,
+        "league_home_goals": 1.32,
+        "league_away_goals": 1.21,
+        "summary": "Modellen forventer 1.76 mål til Udinese Calcio mod 1.80 til US Sassuolo Calcio; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
+      },
+      "uncertain": false
+    },
+    {
       "date": "2027-01-03",
       "match": "RC Celta de Vigo vs RC Deportivo La Coruña",
       "selection": "RC Celta de Vigo",
@@ -73,51 +91,25 @@
       "uncertain": false
     },
     {
-      "date": "2026-12-30",
-      "match": "Ipswich vs Chelsea",
-      "selection": "Chelsea",
-      "probability": 0.3771,
+      "date": "2027-01-06",
+      "match": "Genoa CFC vs AC Monza",
+      "selection": "AC Monza",
+      "probability": 0.3728,
       "explanation": {
-        "home_expected_goals": 1.5,
-        "away_expected_goals": 1.5,
-        "home_attack_strength": 0.91,
-        "home_defence_strength": 1.06,
-        "away_attack_strength": 1.14,
-        "away_defence_strength": 1.09,
-        "league_home_goals": 1.52,
-        "league_away_goals": 1.24,
-        "summary": "Modellen forventer 1.50 mål til Chelsea mod 1.50 til Ipswich; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
-      },
-      "uncertain": false
-    },
-    {
-      "date": "2026-12-30",
-      "match": "Aston Villa vs Liverpool",
-      "selection": "Liverpool",
-      "probability": 0.3737,
-      "explanation": {
-        "home_expected_goals": 1.58,
-        "away_expected_goals": 1.54,
-        "home_attack_strength": 1.03,
-        "home_defence_strength": 1.05,
-        "away_attack_strength": 1.18,
-        "away_defence_strength": 1.01,
-        "league_home_goals": 1.52,
-        "league_away_goals": 1.24,
-        "summary": "Modellen forventer 1.54 mål til Liverpool mod 1.58 til Aston Villa; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
+        "home_expected_goals": 1.61,
+        "away_expected_goals": 1.56,
+        "home_attack_strength": 0.9,
+        "home_defence_strength": 1.24,
+        "away_attack_strength": 1.04,
+        "away_defence_strength": 1.36,
+        "league_home_goals": 1.32,
+        "league_away_goals": 1.21,
+        "summary": "Modellen forventer 1.56 mål til AC Monza mod 1.61 til Genoa CFC; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
       },
       "uncertain": false
     }
   ],
   "bold_upsets": [
-    {
-      "date": "2026-12-30",
-      "match": "Newcastle vs Nott'm Forest",
-      "selection": "Newcastle",
-      "probability": 0.3519,
-      "favorite_probability": 0.4355,
-      "tier": "bold"
-    },
     {
       "date": "2027-01-02",
       "match": "Lille OSC vs RC Strasbourg Alsace",
@@ -132,6 +124,14 @@
       "selection": "Bristol City FC",
       "probability": 0.3298,
       "favorite_probability": 0.4276,
+      "tier": "bold"
+    },
+    {
+      "date": "2027-01-01",
+      "match": "Millwall FC vs Wolves",
+      "selection": "Wolves",
+      "probability": 0.3256,
+      "favorite_probability": 0.4402,
       "tier": "bold"
     }
   ],
@@ -155,7 +155,7 @@
       {
         "type": "double",
         "stake_kr": 20,
-        "combined_probability": 0.2728,
+        "combined_probability": 0.2731,
         "legs": [
           {
             "date": "2027-01-02",
@@ -164,30 +164,30 @@
             "probability": 0.7169
           },
           {
-            "date": "2027-01-03",
-            "match": "RC Celta de Vigo vs RC Deportivo La Coruña",
-            "selection": "RC Celta de Vigo",
-            "probability": 0.3806
+            "date": "2027-01-06",
+            "match": "US Sassuolo Calcio vs Udinese Calcio",
+            "selection": "Udinese Calcio",
+            "probability": 0.3809
           }
         ]
       },
       {
         "type": "single",
         "stake_kr": 20,
-        "combined_probability": 0.3806,
+        "combined_probability": 0.3809,
         "legs": [
           {
-            "date": "2027-01-03",
-            "match": "RC Celta de Vigo vs RC Deportivo La Coruña",
-            "selection": "RC Celta de Vigo",
-            "probability": 0.3806
+            "date": "2027-01-06",
+            "match": "US Sassuolo Calcio vs Udinese Calcio",
+            "selection": "Udinese Calcio",
+            "probability": 0.3809
           }
         ]
       }
     ]
   },
   "smart_double": {
-    "combined_probability": 0.2728,
+    "combined_probability": 0.2731,
     "expected_odds_90": 3.3,
     "note": null,
     "legs": [
@@ -200,10 +200,10 @@
       },
       {
         "role": "surprise",
-        "date": "2027-01-03",
-        "match": "RC Celta de Vigo vs RC Deportivo La Coruña",
-        "selection": "RC Celta de Vigo",
-        "probability": 0.3806
+        "date": "2027-01-06",
+        "match": "US Sassuolo Calcio vs Udinese Calcio",
+        "selection": "Udinese Calcio",
+        "probability": 0.3809
       }
     ]
   },
