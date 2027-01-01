@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 15:56 UTC",
+  "updated": "2027-01-01 16:16 UTC",
   "favorites": [
     {
       "date": "2027-01-02",
@@ -119,19 +119,19 @@
       "tier": "bold"
     },
     {
-      "date": "2027-01-01",
-      "match": "Bristol City FC vs West Ham",
-      "selection": "Bristol City FC",
-      "probability": 0.3298,
-      "favorite_probability": 0.4276,
+      "date": "2027-01-05",
+      "match": "Everton vs Aston Villa",
+      "selection": "Aston Villa",
+      "probability": 0.3249,
+      "favorite_probability": 0.4255,
       "tier": "bold"
     },
     {
-      "date": "2027-01-01",
-      "match": "Millwall FC vs Wolves",
-      "selection": "Wolves",
-      "probability": 0.3256,
-      "favorite_probability": 0.4402,
+      "date": "2027-01-02",
+      "match": "ES Troyes AC vs Stade Rennais FC 1901",
+      "selection": "ES Troyes AC",
+      "probability": 0.3132,
+      "favorite_probability": 0.4816,
       "tier": "bold"
     }
   ],
