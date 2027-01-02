@@ -1,21 +1,21 @@
 {
-  "updated": "2027-01-01 16:16 UTC",
+  "updated": "2027-01-02 14:58 UTC",
   "favorites": [
     {
-      "date": "2027-01-02",
-      "match": "Arsenal vs Ipswich",
-      "selection": "Arsenal",
-      "probability": 0.7169,
+      "date": "2027-01-09",
+      "match": "Willem II Tilburg vs AFC Ajax",
+      "selection": "AFC Ajax",
+      "probability": 0.7028,
       "explanation": {
-        "home_expected_goals": 2.43,
-        "away_expected_goals": 0.87,
-        "home_attack_strength": 1.27,
-        "home_defence_strength": 0.63,
-        "away_attack_strength": 1.12,
-        "away_defence_strength": 1.26,
-        "league_home_goals": 1.52,
-        "league_away_goals": 1.24,
-        "summary": "Modellen forventer 2.43 mål til Arsenal mod 0.87 til Ipswich; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+        "home_expected_goals": 0.95,
+        "away_expected_goals": 2.44,
+        "home_attack_strength": 0.75,
+        "home_defence_strength": 1.25,
+        "away_attack_strength": 1.27,
+        "away_defence_strength": 0.71,
+        "league_home_goals": 1.78,
+        "league_away_goals": 1.54,
+        "summary": "Modellen forventer 2.44 mål til AFC Ajax mod 0.95 til Willem II Tilburg; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
       }
     },
     {
@@ -55,6 +55,24 @@
   ],
   "upsets": [
     {
+      "date": "2027-01-09",
+      "match": "Eintracht Frankfurt vs FC Schalke 04",
+      "selection": "Eintracht Frankfurt",
+      "probability": 0.3857,
+      "explanation": {
+        "home_expected_goals": 1.73,
+        "away_expected_goals": 1.74,
+        "home_attack_strength": 0.9,
+        "home_defence_strength": 1.18,
+        "away_attack_strength": 1.01,
+        "away_defence_strength": 1.01,
+        "league_home_goals": 1.89,
+        "league_away_goals": 1.45,
+        "summary": "Modellen forventer 1.73 mål til Eintracht Frankfurt mod 1.74 til FC Schalke 04; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
+      },
+      "uncertain": false
+    },
+    {
       "date": "2027-01-06",
       "match": "US Sassuolo Calcio vs Udinese Calcio",
       "selection": "Udinese Calcio",
@@ -89,35 +107,9 @@
         "summary": "Modellen forventer 1.57 mål til RC Celta de Vigo mod 1.57 til RC Deportivo La Coruña; vurderingen bygger på hjemmeangreb, hjemmeforsvar og modstanderens udeprofil."
       },
       "uncertain": false
-    },
-    {
-      "date": "2027-01-06",
-      "match": "Genoa CFC vs AC Monza",
-      "selection": "AC Monza",
-      "probability": 0.3728,
-      "explanation": {
-        "home_expected_goals": 1.61,
-        "away_expected_goals": 1.56,
-        "home_attack_strength": 0.9,
-        "home_defence_strength": 1.24,
-        "away_attack_strength": 1.04,
-        "away_defence_strength": 1.36,
-        "league_home_goals": 1.32,
-        "league_away_goals": 1.21,
-        "summary": "Modellen forventer 1.56 mål til AC Monza mod 1.61 til Genoa CFC; vurderingen bygger på udeangreb, udeforsvar og modstanderens hjemmeprofil."
-      },
-      "uncertain": false
     }
   ],
   "bold_upsets": [
-    {
-      "date": "2027-01-02",
-      "match": "Lille OSC vs RC Strasbourg Alsace",
-      "selection": "RC Strasbourg Alsace",
-      "probability": 0.3381,
-      "favorite_probability": 0.4224,
-      "tier": "bold"
-    },
     {
       "date": "2027-01-05",
       "match": "Everton vs Aston Villa",
@@ -127,11 +119,19 @@
       "tier": "bold"
     },
     {
-      "date": "2027-01-02",
-      "match": "ES Troyes AC vs Stade Rennais FC 1901",
-      "selection": "ES Troyes AC",
-      "probability": 0.3132,
-      "favorite_probability": 0.4816,
+      "date": "2027-01-09",
+      "match": "PEC Zwolle vs FC Utrecht",
+      "selection": "PEC Zwolle",
+      "probability": 0.3209,
+      "favorite_probability": 0.4425,
+      "tier": "bold"
+    },
+    {
+      "date": "2027-01-06",
+      "match": "Leeds vs Man City",
+      "selection": "Leeds",
+      "probability": 0.325,
+      "favorite_probability": 0.4072,
       "tier": "bold"
     }
   ],
@@ -142,68 +142,68 @@
       {
         "type": "single",
         "stake_kr": 40,
-        "combined_probability": 0.7169,
+        "combined_probability": 0.7028,
         "legs": [
           {
-            "date": "2027-01-02",
-            "match": "Arsenal vs Ipswich",
-            "selection": "Arsenal",
-            "probability": 0.7169
+            "date": "2027-01-09",
+            "match": "Willem II Tilburg vs AFC Ajax",
+            "selection": "AFC Ajax",
+            "probability": 0.7028
           }
         ]
       },
       {
         "type": "double",
         "stake_kr": 20,
-        "combined_probability": 0.2731,
+        "combined_probability": 0.2711,
         "legs": [
           {
-            "date": "2027-01-02",
-            "match": "Arsenal vs Ipswich",
-            "selection": "Arsenal",
-            "probability": 0.7169
+            "date": "2027-01-09",
+            "match": "Willem II Tilburg vs AFC Ajax",
+            "selection": "AFC Ajax",
+            "probability": 0.7028
           },
           {
-            "date": "2027-01-06",
-            "match": "US Sassuolo Calcio vs Udinese Calcio",
-            "selection": "Udinese Calcio",
-            "probability": 0.3809
+            "date": "2027-01-09",
+            "match": "Eintracht Frankfurt vs FC Schalke 04",
+            "selection": "Eintracht Frankfurt",
+            "probability": 0.3857
           }
         ]
       },
       {
         "type": "single",
         "stake_kr": 20,
-        "combined_probability": 0.3809,
+        "combined_probability": 0.3857,
         "legs": [
           {
-            "date": "2027-01-06",
-            "match": "US Sassuolo Calcio vs Udinese Calcio",
-            "selection": "Udinese Calcio",
-            "probability": 0.3809
+            "date": "2027-01-09",
+            "match": "Eintracht Frankfurt vs FC Schalke 04",
+            "selection": "Eintracht Frankfurt",
+            "probability": 0.3857
           }
         ]
       }
     ]
   },
   "smart_double": {
-    "combined_probability": 0.2731,
-    "expected_odds_90": 3.3,
+    "combined_probability": 0.2711,
+    "expected_odds_90": 3.32,
     "note": null,
     "legs": [
       {
         "role": "solid",
-        "date": "2027-01-02",
-        "match": "Arsenal vs Ipswich",
-        "selection": "Arsenal",
-        "probability": 0.7169
+        "date": "2027-01-09",
+        "match": "Willem II Tilburg vs AFC Ajax",
+        "selection": "AFC Ajax",
+        "probability": 0.7028
       },
       {
         "role": "surprise",
-        "date": "2027-01-06",
-        "match": "US Sassuolo Calcio vs Udinese Calcio",
-        "selection": "Udinese Calcio",
-        "probability": 0.3809
+        "date": "2027-01-09",
+        "match": "Eintracht Frankfurt vs FC Schalke 04",
+        "selection": "Eintracht Frankfurt",
+        "probability": 0.3857
       }
     ]
   },
